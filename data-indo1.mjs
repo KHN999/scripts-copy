@@ -778,7 +778,7 @@ export const SCENES = [
       + "AN ORDINARY LIVING WOMAN AND HER COLOUR IS STILL GOOD. ⚠️ HER HAIR ENDS AT HER "
       + "SHOULDER. ⚠️ THE HARD BULB THROWS HER EYE SOCKETS INTO SHADOW. ⚠️ SHE IS THE ONLY "
       + "PERSON IN FRAME.",
-    u: ["ဒီတစ်ခါ ကလေးအသံနဲ့။", "ကျွန်တော် ငါးနှစ်သားလောက်က အသံနဲ့။",
+    u: ["ဒီတစ်ခါတော့ ကလေးအသံနဲ့။", "ကျွန်တော် ငါးနှစ်သားလောက်က အသံနဲ့။",
       "“အမေ… သားကို မချစ်တော့ဘူးလား။”"] },
 
   { t: "She Fetched the Ladder", l: "မီးဖိုချောင်", k: "insert", tm: "bulb",
