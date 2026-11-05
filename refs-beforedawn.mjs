@@ -292,6 +292,26 @@ export const LOCS = [
       + "⚠️ A RUINED BRICK WELL-HEAD WITH ITS COPING HALF COLLAPSED SITS BESIDE THE PATH. ⚠️ ALMOST "
       + "NO LIGHT REACHES THE GROUND. ⚠️ THERE IS NOBODY IN THE PICTURE." },
 
+  /**
+   * ⚠️ ADDED FOR EPISODE 2 AND BUILT FOR EPISODE 3.
+   *
+   * The refectory plate is an interior and there was no way to show the hall
+   * lighting itself up from across the village — which is how episode 2 hands
+   * over to game 3, and where episode 3 opens. The exterior is its own plate
+   * so that the building is the same building in both.
+   */
+  { name: "ဘုန်းကြီးကျောင်းဟောင်း", en: "The old monastery from outside",
+    prompt:
+      "⚠️ A LARGE OLD WOODEN MYANMAR MONASTERY STANDING ALONE AT NIGHT, seen from the open ground "
+      + "in front of it. ⚠️ THE LONG TEAK HALL IS RAISED ON HEAVY ROUND POSTS WITH A BROAD VERANDAH "
+      + "AND A CARVED BALUSTRADE RUNNING ALONG THE FRONT, and a flight of worn timber steps comes "
+      + "down from the middle of it to the earth. ⚠️ THREE TIERED ROOFS RISE BEHIND ONE ANOTHER "
+      + "ABOVE IT, each with carved barge-boards and a finial, the shingles grey and lifting at the "
+      + "edges. ⚠️ TALL TIMBER DOORS STAND AT THE HEAD OF THE STEPS, SHUT, bound with black iron "
+      + "straps gone orange with rust. ⚠️ THE WALLS ARE DARK WEATHERED TEAK PLANKING AND THE "
+      + "GROUND IN FRONT IS BARE PACKED EARTH. ⚠️ THE BUILDING IS UNLIT AND THE SKY BEHIND IT IS "
+      + "BLACK. ⚠️ THERE IS NOBODY IN THE PICTURE." },
+
   { name: "ဆွမ်းစားဆောင်", en: "The monastery refectory — Game 3",
     prompt:
       "⚠️ THE EATING HALL OF AN OLD WOODEN MYANMAR MONASTERY AT NIGHT, seen from one end. ⚠️ ONE "
