@@ -816,50 +816,66 @@ export const SCENES = [
   { t: "Both of Us Took a Fever", l: "အိမ်ဟောင်း", k: "insert",
     tm: "bluenight", w: ["အိမ်ဟောင်း"],
     g: "တစ်ည — အမွှာနှစ်ယောက်လုံး အဖျားတက်တယ်။ အမေ အိပ်ပျော်သွားတယ်။",
-    p: "Tight insert low across the small bed in cold blue night light. ⚠️ THE SHEET IS PUSHED "
-      + "INTO TWO LONG SHALLOW HOLLOWS SIDE BY SIDE, each about the length of a small child, the "
-      + "cotton creased and damp-looking and rucked up between them. ⚠️ TWO PILLOWS AT THE HEAD, "
-      + "BOTH DENTED. A folded wet cloth lies on the edge of the frame. ⚠️ THE FRAME HOLDS THE "
-      + "BED AND THE SHEET AND NOTHING ELSE.",
+    p: "Tight and close over the head of the small bed in cold blue night light. ⚠️ TWO SMALL "
+      + "BOYS LIE ASLEEP SIDE BY SIDE UNDER ONE THIN COTTON SHEET, both turned the same way "
+      + "onto their sides and away from camera, so the frame holds the backs of two identical "
+      + "dark heads on two pillows. ⚠️ THEY ARE PLAINLY ALIVE AND ASLEEP — the sheet rising "
+      + "over a breathing back, damp hair stuck at one neck, a folded wet cloth laid across the "
+      + "nearer boy's temple. ⚠️ THE ROOM IS LIVED IN BUT POOR: a thin mattress under them, the "
+      + "bare plank wall behind the bed, a cup and a pair of small sandals on the boards. Blue "
+      + "light in bars through the shutter.",
     u: ["တစ်ည—", "အမွှာနှစ်ယောက်လုံး အဖျားတက်တယ်။", "အမေ အိပ်ပျော်သွားတယ်။"] },
 
   { t: "In the Morning There Was One", c: [[1, "stinger"]], l: "အိမ်ဟောင်း", k: "insert",
     tm: "day", w: ["အိမ်ဟောင်း"],
     g: "⚠️ မနက်နိုးတော့ ကုတင်ပေါ်မှာ ကလေးတစ်ယောက်ပဲ ရှိတော့တယ်။ နောက်တစ်ယောက် ပျောက်သွားတယ်။",
-    p: "Tight insert low across the same bed, now in flat grey morning light. ⚠️ ONE OF THE TWO "
-      + "HOLLOWS IN THE SHEET IS STILL PRESSED DOWN AND CREASED; ⚠️ THE OTHER HAS GONE "
-      + "COMPLETELY SMOOTH AND FLAT, the cotton lying even and cold with its pillow plump and "
-      + "undented beside it. ⚠️ THE TWO HALVES OF ONE BED, ONE SLEPT IN AND ONE NOT. Even "
-      + "daylight, no shadow.",
+    p: "Tight and close over the head of the small bed, now in flat grey morning light. ⚠️ ONE "
+      + "SMALL BOY LIES THERE ALONE, on his side and turned away from camera, the back of his "
+      + "head on one pillow and the thin sheet still over him. ⚠️ THE OTHER HALF OF THE BED IS "
+      + "BARE COTTON AND AN EMPTY PILLOW — the sheet lying flat and even across it, the pillow "
+      + "plump and smooth, the whole of that half untouched. ⚠️ ONE CHILD IN A BED THAT TWO "
+      + "SLEPT IN. The wet cloth has slid off onto the floorboards. The same lived-in poor "
+      + "room, bare plank wall, even daylight through the open shutter, shadowless.",
     u: ["မနက်နိုးတော့—", "ကုတင်ပေါ်မှာ ကလေးတစ်ယောက်ပဲ ရှိတော့တယ်။", "နောက်တစ်ယောက် ပျောက်သွားတယ်။"] },
 
   { t: "The Door and the Window Were Shut", l: "အိမ်ဟောင်း", k: "room",
     tm: "day", w: ["အိမ်ဟောင်း"],
     g: "တံခါးပိတ်ထားတယ်။ ပြတင်းပေါက်ပိတ်ထားတယ်။ ဘယ်သူဝင်ထားတဲ့အရိပ်အယောင်မှ မရှိဘူး။",
-    p: "The old house room in flat grey morning light. ⚠️ THE PLANK DOOR IS CLOSED AND ITS "
-      + "WOODEN BOLT IS STILL ACROSS ON THE INSIDE; THE SHUTTER IS CLOSED AND ITS CATCH IS STILL "
-      + "HOOKED. A fine undisturbed dust lies along the floorboards from the door to the bed. "
-      + "⚠️ THE ROOM IS SEALED FROM THE INSIDE AND NOTHING IN IT HAS BEEN MOVED. The bed is at "
-      + "the edge of frame.",
+    p: "The corner of the lived-in room that holds the door and the window, in flat grey "
+      + "morning light. ⚠️ THE PLANK DOOR IS CLOSED AND A WOODEN BAR LIES ACROSS IT ON THE "
+      + "INSIDE, dropped into two iron keepers. ⚠️ BESIDE IT THE SHUTTER IS PULLED TO AND ITS "
+      + "HOOK IS DOWN IN THE EYE. ⚠️ BOTH FASTENINGS ARE SHUT AND BOTH ARE ON THIS SIDE OF THE "
+      + "WALL. A hard line of white morning light lies under the door across the floorboards, "
+      + "and a second thin line comes through the gap between the shutter boards. The small bed "
+      + "stands at the edge of frame with its sheet thrown back.",
     u: ["တံခါးပိတ်ထားတယ်။", "ပြတင်းပေါက်ပိတ်ထားတယ်။", "ဘယ်သူဝင်ထားတဲ့အရိပ်အယောင်မှ မရှိဘူး။",
       "ရဲခေါ်တယ်။ ရှာတယ်။", "မတွေ့ဘူး။"] },
 
   { t: "He Did Not Know His Own Name", c: [[1, "stinger"]], l: "အိမ်ဟောင်း",
     k: "mother", tm: "day", w: ["အိမ်ဟောင်း", "အမေ"],
     g: "⚠️ ပိုထူးဆန်းတာက — ကျန်ခဲ့တဲ့ကလေး နိုးလာတော့ သူ့နာမည်ကို မမှတ်မိဘူး။ “မသိဘူး”",
-    p: "In the old house room in flat grey morning light, low and close. ⚠️ A SMALL BOY IS SITTING UP ON THE EDGE OF THE BED, AWAKE, SEEN FROM BEHIND — the back of his head and his two shoulders fill the near foreground, soft and out of focus, and ⚠️ HIS FACE IS NOT IN THE FRAME. ⚠️ BEYOND HIM AND SHARP, HIS MOTHER IS CROUCHED DOWN IN FRONT OF HIM WITH HER FACE LEVEL WITH HIS, and she has just been answered: her eyes are wide and fixed, her mouth is open and nothing is coming out of it, and one hand has stopped halfway to his shoulder. ⚠️ THE SHOT BELONGS TO HER FACE. Even grey window light, shadowless; the bare plank wall behind.",
+    p: "Close on the mother in the lived-in room, in flat grey morning light. ⚠️ THIS IS THE "
+      + "SAME WOMAN AS THE MOTHER REFERENCE, TWENTY-THREE YEARS EARLIER — about thirty-seven, "
+      + "the same face and the same build, her hair still black and tied back, a faded house "
+      + "longyi and a cotton blouse. ⚠️ SHE IS CROUCHED DOWN WITH HER FACE AT A CHILD'S HEIGHT "
+      + "AND SHE HAS JUST BEEN ANSWERED: her eyes wide and fixed, her mouth open and her breath "
+      + "held, one hand stopped in the air halfway to his shoulder. ⚠️ OF THE BOY, ONLY ONE "
+      + "SMALL SHOULDER AND THE EDGE OF THE BACK OF HIS HEAD ARE IN THE NEAR CORNER OF FRAME, "
+      + "soft and far out of focus. ⚠️ THE SHOT BELONGS TO HER FACE. Bare plank wall behind, "
+      + "even window light, shadowless.",
     u: ["ဒါပေမယ့်—", "ပိုထူးဆန်းတာက…", "ကုတင်ပေါ်ကျန်ခဲ့တဲ့ကလေးက နိုးလာတော့—",
       "သူ့နာမည်ကို မမှတ်မိဘူး။", "“သားနာမည် ဘာလဲ” လို့ အမေမေးတော့—", "ကလေးက—", "“မသိဘူး”",
       "လို့ ဖြေတယ်။"] },
 
-  { t: "Nobody Could Tell Which One Was Left", l: "အမေ့မီးဖိုချောင်",
-    k: "insert", tm: "day", w: ["မွေးစာရင်း"],
+  { t: "Nobody Could Tell Which One Was Left", k: "insert", tm: "day", w: ["မွေးစာရင်း"],
     g: "⚠️ အမွှာနှစ်ယောက်က ရုပ်ချင်းအရမ်းတူတယ်။ မွေးရာပါအမှတ်လည်း မရှိဘူး။ ကျန်ခဲ့တာ လင်းထက်လား၊ လင်းခန့်လား — ဘယ်သူမှ မသိတော့ဘူး။",
-    p: "Straight down on the two birth certificates again, now ⚠️ LYING SLIGHTLY OVERLAPPED SO "
-      + "THAT ONE PARTLY COVERS THE OTHER, in flat daylight on dark boards. ⚠️ THEY ARE "
-      + "INDISTINGUISHABLE EXCEPT FOR THE HANDWRITTEN ENTRIES, which stay soft and partly "
-      + "occluded. ⚠️ A MAN'S HAND RESTS FLAT ACROSS BOTH OF THEM AT ONCE, covering the name on "
-      + "each. Even grey light, no shadow.",
+    p: "Straight down on the two birth certificates on dark floorboards in flat daylight, ⚠️ "
+      + "OVERLAPPED SO THAT THE EDGE OF ONE LIES ACROSS THE CORNER OF THE OTHER. ⚠️ THE TWO "
+      + "SHEETS ARE THE SAME PAPER, THE SAME PRINTED GRID, THE SAME DULL RED STAMP AND THE SAME "
+      + "BALLPOINT HAND — at a glance they are one document twice. ⚠️ A MAN'S HAND LIES FLAT "
+      + "ACROSS BOTH NAME LINES AT ONCE, the fingers over one and the heel of the palm over the "
+      + "other. What handwriting is still showing stays soft and partly occluded. Even grey "
+      + "light, shadowless.",
     u: ["အမွှာနှစ်ယောက်က ရုပ်ချင်းအရမ်းတူတယ်။", "မွေးရာပါအမှတ်လည်း မရှိဘူး။", "ကျန်ခဲ့တာ—",
       "လင်းထက်လား။", "လင်းခန့်လား။", "ဘယ်သူမှ မသိတော့ဘူး။"] },
 
@@ -952,45 +968,56 @@ export const SCENES = [
 
   /* ── XVII · THE DOOR ON THE WALL ──────────────────────────────────────── */
   { t: "I Went Back to the Old House", l: "အိမ်ဟောင်း", k: "room", tm: "bluenight",
-    w: ["အိမ်ဟောင်း"],
+    w: ["အိမ်ဟောင်း", "လင်းထက်"],
     g: "အဲဒီည ကျွန်တော် အိမ်ဟောင်းကို ပြန်သွားတယ် — နှစ်ပေါင်းနှစ်ဆယ်ကျော် လူမနေတော့ဘူး။",
-    p: "The old house room at night, ⚠️ NOW TWENTY YEARS EMPTY — the small wooden bed frame bare "
-      + "to its grey slats with no mattress, the paint on the plank walls gone to patches, thick "
-      + "dust over the floorboards, the flex hanging with no bulb. ⚠️ THE ROOM IS COMPLETELY "
-      + "EMPTY APART FROM THE BED. Cold blue light in bars through the warped shutter.",
+    p: "The abandoned room at night, camera just inside the doorway. ⚠️ LIN HTET STANDS IN THE "
+      + "MIDDLE OF THE BARE FLOOR SEEN FROM DIRECTLY BEHIND — the back of his head and his two "
+      + "shoulders to camera, his dark grey shirt and checked longyi, rubber slippers in the "
+      + "dust. ⚠️ HE HOLDS A PHONE UP IN ONE HAND AND ITS SCREEN THROWS A SMALL WHITE LIGHT "
+      + "ONTO THE PLANK WALL IN FRONT OF HIM. The room around him is twenty years empty — the "
+      + "small wooden bed frame bare to its grey slats, the paint gone to patches, thick dust "
+      + "over the floorboards, a bare flex hanging from the ceiling. Cold blue light in bars "
+      + "through the warped shutter; the phone is the one warm thing in the picture.",
     u: ["အဲဒီည—", "ကျွန်တော် အိမ်ဟောင်းကို ပြန်သွားတယ်။", "အမေတို့ နေခဲ့တဲ့အိမ်။",
       "နှစ်ပေါင်းနှစ်ဆယ်ကျော် လူမနေတော့ဘူး။"] },
 
   { t: "A Door Appeared on the Wall", c: [[1, "stinger"]], l: "အိမ်ဟောင်း", k: "room",
     tm: "bluenight", w: ["အိမ်ဟောင်း"],
     g: "⚠️ ညသန်းခေါင်ရောက်တော့ — အိပ်မက်မက်တာ မဟုတ်ဘူး။ ကျွန်တော် နိုးနေတုန်း အခန်းနံရံမှာ တံခါးတစ်ချပ် ပေါ်လာတယ်။",
-    p: "The old house room at night, framed square on the blank plank wall opposite the bed. "
-      + "⚠️ A TALL CLOSED DOOR NOW STANDS IN THE MIDDLE OF THAT WALL — set into the planks as if "
-      + "it had always been there, the same plain panelled door that is drawn on the black card, "
-      + "⚠️ BUT THE WALL AROUND IT IS CONTINUOUS AND UNBROKEN AND THE PLANK LINES RUN BEHIND IT. "
-      + "Dust on the boards is undisturbed right up to its foot. Cold blue light.",
+    p: "The abandoned room at night, framed square on the blank plank wall opposite the bed. "
+      + "⚠️ A TALL CLOSED DOOR STANDS IN THE MIDDLE OF THAT WALL — a plain panelled wooden door "
+      + "with its foot on the floorboards, ⚠️ FLUSH WITH THE PLANKS AND SET STRAIGHT INTO THEM, "
+      + "the plank lines running up to its two edges and meeting them. ⚠️ IT IS NEWER, CLEANER "
+      + "AND BETTER MADE THAN ANYTHING ELSE IN THE ROOM, its paint whole where the wall around "
+      + "it has gone to patches. Dust lies even over the boards right up to the foot of it. "
+      + "Cold blue light through the shutter falls across the wall and the door together.",
     u: ["ညသန်းခေါင်ရောက်တော့—", "အိပ်မက်မက်တာ မဟုတ်ဘူး။", "ကျွန်တော် နိုးနေတုန်း—",
       "အခန်းနံရံမှာ တံခါးတစ်ချပ် ပေါ်လာတယ်။", "THE OTHER။"] },
 
   { t: "The Road Was on the Other Side", l: "အိမ်ဟောင်း", k: "room",
     tm: "moon", w: ["အိမ်ဟောင်း", "အိပ်မက်လမ်း"],
     g: "⚠️ ကျွန်တော် ဖွင့်လိုက်တယ် — တစ်ဖက်မှာ အိပ်မက်ထဲက လမ်း။",
-    p: "In the old house room, the door in the wall now standing open. ⚠️ THROUGH THE DOORWAY, "
-      + "INSTEAD OF THE NEXT ROOM, THE LONG PALE ROAD RUNS AWAY UNDER A FULL MOON — open ground, "
-      + "deep blue-black sky, the two far towers. ⚠️ THE COLD BLUE MOONLIGHT FROM BEYOND IT FALLS "
-      + "INTO THE DUSTY ROOM IN A HARD RECTANGLE ON THE FLOORBOARDS. The bare bed frame sits in "
-      + "the near dark. The join between the two places is a clean line.",
+    p: "Inside the abandoned room at night, the door in the plank wall standing wide open. ⚠️ "
+      + "THE ROOM REFERENCE IS WHAT LIES ON THIS SIDE OF THE DOORWAY: dark floorboards, thick "
+      + "dust, bare plank walls. ⚠️ THE ROAD REFERENCE IS WHAT LIES THROUGH IT: a long pale "
+      + "earth road running straight away to a vanishing point under a full moon in a deep "
+      + "blue-black sky. ⚠️ THE DOORWAY IS A CLEAN BRIGHT RECTANGLE OF OPEN COUNTRY IN THE "
+      + "MIDDLE OF AN INDOOR WALL, and the cold moonlight coming through it lies on the "
+      + "floorboards as a hard-edged rectangle of light. The dark room fills the rest of the "
+      + "frame.",
     u: ["ကျွန်တော် ဖွင့်လိုက်တယ်။", "တစ်ဖက်မှာ—", "အိပ်မက်ထဲက လမ်း။"] },
 
   /* ── XVIII · HIS FACE IS MINE ─────────────────────────────────────────── */
   { t: "A Child at the End of the Road", l: "အိပ်မက်လမ်း", k: "road",
     tm: "moon", w: ["အိပ်မက်လမ်း"],
     g: "လမ်းအဆုံးမှာ ကလေးတစ်ယောက် ရပ်နေတယ်။",
-    p: "Along the dream road at chest height. ⚠️ A SINGLE SMALL FIGURE STANDS FAR DOWN THE ROAD "
-      + "AT THE LIMIT OF THE LIGHT, facing this way, ⚠️ TOO DISTANT FOR ANY FEATURE TO BE "
-      + "RESOLVED — a white shirt, dark shorts, bare feet, a shape and nothing more. The pale "
-      + "road runs away to him between low dark scrub; the full moon above; the two towers either "
-      + "side. Cold, even, shadowless light.",
+    p: "Along the dream road at chest height, the pale packed earth running straight away to a "
+      + "vanishing point under a full moon. ⚠️ ONE SMALL BOY STANDS ON THE ROAD FAR DOWN IT, "
+      + "FACING THIS WAY. ⚠️ HE IS ABOUT ONE-EIGHTH THE HEIGHT OF THE FRAME AND FAR ENOUGH OFF "
+      + "THAT HE READS AS A WHITE SHIRT, DARK SHORTS AND BARE LEGS AND THAT IS ALL — his face "
+      + "too small and too distant to make out. ⚠️ HE IS THE ONLY FIGURE IN THE PICTURE. Low "
+      + "dark scrub either side, the moon high in a deep blue-black sky, the road a little "
+      + "brighter than the ground around it. Cold, even, shadowless light.",
     u: ["လမ်းအဆုံးမှာ—", "ကလေးတစ်ယောက် ရပ်နေတယ်။"] },
 
   { t: "This Time I Saw His Face", c: [[1, "bigstinger"]], l: "အိပ်မက်လမ်း", k: "child",
@@ -1134,12 +1161,18 @@ export const SCENES = [
     u: ["ဒါပေမယ့်—", "စားပွဲရှေ့မှာ ကုလားထိုင်နှစ်လုံးမဟုတ်တော့ဘူး။", "သုံးလုံး။",
       "အလယ်ခုံပေါ်မှာ—", "ကတ်တစ်ချပ်။"] },
 
-  { t: "Now There Are Three Children", c: [[1, "bigstinger"]], l: "ဟောခန်း", k: "card",
+  { t: "Now There Are Three Children", c: [[1, "bigstinger"]], k: "card",
     tm: "day", w: ["ကတ်မည်း"],
     g: "⚠️ ကတ်ပုံ ပြောင်းနေပြီ — မနေ့က ကလေးနှစ်ယောက်။ အခု ကလေးသုံးယောက်။ နှစ်ယောက်က အတွင်းမှာ၊ တစ်ယောက်က အပြင်မှာ။",
-    p: "Straight down, the black-ground card filling most of the frame in flat daylight. ⚠️ SAME "
-      + "FLAT HEAVY-OUTLINED DRAWING, SAME DEAD BLACK GROUND, SAME TALL CLOSED DOOR IN THE "
-      + "MIDDLE, SAME TITLE BANNER READING THE OTHER — ⚠️ BUT THERE ARE NOW THREE SMALL FLAT FIGURES OF CHILDREN INSTEAD OF TWO: ⚠️ TWO OF THEM BEHIND THE DOOR, drawn as if seen through the doorway AND BOTH IN PLAIN WHITE SHIRTS, ⚠️ AND ONE STANDING OUTSIDE IT IN FRONT, CENTRED ON THE CARD. ⚠️ THE ONE IN FRONT IS NOT DRESSED LIKE THE OTHER TWO. ⚠️ THE FOOL'S COSTUME, EXACTLY: a short belted tunic in mustard yellow with three or four dull blue patches sewn onto it at the hem and one shoulder, a narrow red belt at the waist, bare legs and bare feet, and a small soft cap in the same mustard yellow. All three have faces of two dots and a line.",
+    p: "Straight down, the black-ground card filling most of the frame on the dark cloth in "
+      + "flat daylight, a tall closed door drawn face on in the middle of it. ⚠️ THERE ARE "
+      + "THREE SMALL FLAT FIGURES OF CHILDREN AT THAT DOOR: ⚠️ TWO OF THEM BEHIND IT, "
+      + "drawn as if seen through the doorway, BOTH IN PLAIN WHITE SHIRTS, ⚠️ AND A THIRD "
+      + "STANDING OUTSIDE IT IN FRONT, CENTRED AND NEARER THE FOOT OF THE CARD. ⚠️ THE THIRD "
+      + "ONE IS DRESSED DIFFERENTLY FROM THE OTHER TWO: a short belted tunic in mustard yellow "
+      + "with three or four dull blue patches sewn on at the hem and one shoulder, a narrow red "
+      + "belt at the waist, bare legs, bare feet, and a small soft cap in the same mustard "
+      + "yellow. Faces are two dots and a line. Even grey light.",
     u: ["မသန္တာ ဖြည်းဖြည်းကောက်လိုက်တယ်။", "THE OTHER။", "ဒါပေမယ့်—", "ကတ်ပုံ ပြောင်းနေပြီ။",
       "မနေ့က—", "တံခါးရှေ့မှာ ကလေးနှစ်ယောက် ရှိတယ်။", "အခု—", "ကလေးသုံးယောက်။",
       "နှစ်ယောက်က တံခါးအတွင်းဘက်မှာ။", "တစ်ယောက်က တံခါးအပြင်မှာ ရပ်နေတယ်။"] },
@@ -1191,33 +1224,47 @@ export const SCENES = [
       "ဖုန်းကျသွားတယ်။"] },
 
   /* ── XXIII · SEVENTY-NINE ─────────────────────────────────────────────── */
-  { t: "All Three Cards Are Still Here", l: "ဟောခန်း", k: "card",
+  { t: "All Three Cards Are Still Here", k: "card",
     tm: "day", cards: true, w: ["ကတ်ထုပ်", "ကတ်မည်း"],
     g: "⚠️ The Sun၊ The Moon၊ The Fool — ကတ်သုံးချပ်လုံး စားပွဲပေါ်မှာ ရှိနေသေးတယ်။",
-    p: "Straight down on the table in flat daylight. ⚠️ THREE CREAM CARDS LIE FACE UP TOGETHER — "
-      + "THE SUN, THE MOON AND THE FOOL — among the scattered rest of the deck, ⚠️ AND THE BLACK CARD LIES FACE UP BESIDE THEM, obviously a different colour from everything else on the cloth. ⚠️ ON THE BLACK CARD, THREE SMALL FLAT CHILD FIGURES AT THE DRAWN DOOR: TWO BEHIND IT IN PLAIN WHITE SHIRTS AND ONE OUT IN FRONT, ⚠️ AND THE ONE IN FRONT IS DRESSED DIFFERENTLY FROM THE OTHER TWO. ⚠️ THE FOOL'S COSTUME, EXACTLY: a short belted tunic in mustard yellow with three or four dull blue patches sewn onto it at the hem and one shoulder, a narrow red belt at the waist, bare legs and bare feet, and a small soft cap in the same mustard yellow. ⚠️ ALL FOUR CARDS ARE IN THE SAME FLAT HEAVY-OUTLINED STYLE. Even grey light; the "
-      + "cold candle stub at the edge of frame.",
+    p: "Straight down on the dark table cloth in flat daylight. ⚠️ FOUR CARDS LIE FACE UP ON "
+      + "IT AND THE FRAME HOLDS THOSE FOUR AND THE CLOTH. ⚠️ THREE OF THEM ARE CREAM AND DRAWN "
+      + "IN THE DECK'S FLAT HEAVY-OUTLINED STYLE, LYING IN A ROW: a sun with a face in it, a "
+      + "moon with a face between two far towers, and a young figure walking with a bundle on a "
+      + "stick over one shoulder. ⚠️ THE FOURTH LIES JUST BELOW THEM AND ITS GROUND IS DEAD "
+      + "BLACK — one dark card against three cream ones, plainly a different colour from "
+      + "everything else on the cloth. ⚠️ ON THE BLACK ONE, THE DRAWN DOOR WITH THREE SMALL "
+      + "FLAT CHILD FIGURES AT IT: TWO BEHIND IT IN WHITE SHIRTS AND ONE OUT IN FRONT IN A "
+      + "MUSTARD YELLOW PATCHED TUNIC AND CAP. Even grey light, shadowless.",
     u: ["မသန္တာ စားပွဲပေါ်က ကတ်ကို ပြန်ကြည့်တယ်။", "ကလေးသုံးယောက်။", "ပြီးတော့—",
       "အခုမှ သူ သတိထားမိတယ်။", "The Sun။ The Moon။ The Fool။", "အဲဒီကတ်သုံးချပ်လုံး—",
       "စားပွဲပေါ်မှာ ရှိနေသေးတယ်။"] },
 
-  { t: "Only the Third One Matches", l: "ဟောခန်း", k: "insert", tm: "day",
+  { t: "Only the Third One Matches", k: "insert", tm: "day",
     w: ["ကတ်မည်း"],
     g: "⚠️ ကလေးသုံးယောက်ထဲမှာ The Sun ရဲ့ကလေးလည်း မရှိဘူး။ The Moon ရဲ့ကလေးလည်း မရှိဘူး။ အလယ်က တတိယကလေးကသာ The Fool ကတ်ထဲက အဝတ်အစားနဲ့ တစ်ပုံစံတည်း။",
-    p: "Tight insert on the lower half of the black card in flat daylight, holding ⚠️ THE SMALL "
-      + "FLAT FIGURE STANDING OUTSIDE THE DRAWN DOOR. ⚠️ THE FOOL'S COSTUME, EXACTLY: a short belted tunic in mustard yellow with three or four dull blue patches sewn onto it at the hem and one shoulder, a narrow red belt at the waist, bare legs and bare feet, and a small soft cap in the same mustard yellow. ⚠️ THESE ARE EXACTLY THE CLOTHES THE YOUNG FIGURE WEARS ON THE FOOL CARD, down to the patches and the cap — while ⚠️ THE TWO FIGURES BEHIND THE DOOR, SOFT AT THE EDGE OF FRAME, ARE IN PLAIN WHITE SHIRTS. Black ground, heavy black outline, flat colour. Even grey light.",
+    p: "Tight insert straight down on the lower part of the black card in flat daylight, ⚠️ "
+      + "HOLDING THE ONE SMALL FLAT FIGURE THAT STANDS OUT IN FRONT OF THE DRAWN DOOR, filling "
+      + "most of the frame. ⚠️ HE WEARS A SHORT BELTED TUNIC IN MUSTARD YELLOW WITH THREE OR "
+      + "FOUR DULL BLUE PATCHES SEWN ON AT THE HEM AND ONE SHOULDER, a narrow red belt at the "
+      + "waist, bare legs, bare feet, and a small soft cap in the same mustard yellow. ⚠️ HE IS "
+      + "DRAWN FLAT IN HEAVY BLACK OUTLINE ON THE DEAD BLACK GROUND, his face two dots and a "
+      + "line. ⚠️ THE FOOT OF THE DRAWN DOOR AND THE PLAIN WHITE CARD BORDER SIT AT THE EDGES "
+      + "OF FRAME, SOFT. Even grey light.",
     u: ["ဒါပေမယ့်—", "THE OTHER ကတ်ထဲက ကလေးသုံးယောက်ထဲမှာ—", "The Sun ရဲ့ကလေးလည်း မရှိဘူး။",
       "The Moon ရဲ့ကလေးလည်း မရှိဘူး။", "အလယ်မှာ ရပ်နေတဲ့ တတိယကလေးကသာ—",
       "The Fool ကတ်ထဲက ကလေးဝတ်ထားတဲ့ အဝတ်အစားနဲ့ တစ်ပုံစံတည်း။"] },
 
-  { t: "She Counts Them First Now", c: [[1, "bigstinger"]], l: "ဟောခန်း", k: "insert", tm: "day",
+  { t: "She Counts Them First Now", c: [[1, "bigstinger"]], k: "insert", tm: "day",
     cards: true, w: ["ကတ်ထုပ်", "မသန္တာ"],
     g: "⚠️ နိဂုံး — အဲဒီနေ့ကစပြီး မသန္တာဟာ တားရော့ဖတ်ပေးတိုင်း ကတ် ၇၈ ချပ်ရှိမရှိ အရင်ရေတွက်တယ်။ ဘာလို့လဲဆိုတော့ — တစ်ခါတလေ **၇၉ ချပ် ဖြစ်နေတတ်လို့ပဲ။**",
-    p: "Tight insert on a woman's two hands counting a deck of tarot cards on the dark cloth in "
-      + "flat daylight — ⚠️ ONE HAND HOLDING THE STACK AND THE OTHER THUMBING CARDS OFF THE TOP "
-      + "ONE AT A TIME INTO A SECOND PILE, caught mid-count with one card in the air between "
-      + "them. ⚠️ HER HANDS ARE STEADY AND HER MOVEMENT IS PRACTISED. Cream edges, soft corners, "
-      + "grubby from use. ⚠️ THE FRAME HOLDS ONLY THE HANDS AND THE CARDS.",
+    p: "Tight insert straight down on the dark cloth in flat daylight, ⚠️ HOLDING TWO HANDS "
+      + "AND A DECK OF CARDS AND THE CLOTH THEY REST ON. ⚠️ OF THE WOMAN, ONLY HER HANDS AND "
+      + "HER DARK RED CUFFS ARE IN FRAME — long dry steady hands with short unpainted nails. ⚠️ "
+      + "ONE HAND HOLDS THE STACK AND THE OTHER THUMBS CARDS OFF THE TOP ONE AT A TIME INTO A "
+      + "SECOND PILE, caught mid-count with one card in the air between the two piles. Cream "
+      + "edges, soft corners, grubby from long use. ⚠️ HER HANDS ARE STEADY AND THE MOVEMENT IS "
+      + "PRACTISED. Even grey light, shadowless.",
     u: ["အဲဒီနေ့ကစပြီး—", "မသန္တာဟာ လူတစ်ယောက်ကို တားရော့ဖတ်ပေးတိုင်း—",
       "ကတ် ၇၈ ချပ်ရှိမရှိ အရင်ရေတွက်တယ်။", "ဘာလို့လဲဆိုတော့—", "တစ်ခါတလေ…",
       "၇၉ ချပ် ဖြစ်နေတတ်လို့ပဲ။"] },
