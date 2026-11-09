@@ -109,7 +109,7 @@ export const PROPS = [
       "⚠️ ONE TAROT CARD, THE SAME SIZE, STOCK AND DRAWING STYLE AS THE DECK — heavy black "
       + "outlines, flat colour, white border, title banner at the foot — ⚠️ BUT ITS BACKGROUND IS "
       + "DEAD BLACK WHERE EVERY OTHER CARD IS CREAM. Photographed square on, filling the frame. "
-      + "⚠️ IN THE MIDDLE OF IT, DRAWN FLAT AND SIMPLY, A TALL CLOSED DOOR SEEN FACE ON, and small flat child figures standing at it with no faces drawn in beyond two dots and a line. ⚠️ THE TITLE BANNER READS THE OTHER. ⚠️ THIS PLATE FIXES THE BLACK GROUND, THE DOOR, THE DRAWING STYLE AND THE BANNER. How many children are on the card and what they are wearing CHANGES during the film and is stated by each shot — this is the only card in the deck whose picture does not stay the same. The card "
+      + "⚠️ IN THE MIDDLE OF IT, DRAWN FLAT AND SIMPLY, A TALL PANELLED WOODEN DOOR SEEN ALMOST FACE ON WITH A SMALL GLAZED PANE IN ITS UPPER HALF, a child standing outside it and a child's face at the pane. ⚠️ BOTH ARE IN PLAIN WHITE LONG-SLEEVED SHIRTS, DARK TROUSERS AND BARE FEET, with simple drawn faces of a few lines each. ⚠️ THE TITLE BANNER READS THE OTHER. ⚠️ THIS PLATE FIXES THE BLACK GROUND, THE DOOR, THE CHILDREN'S CLOTHES, THE DRAWING STYLE AND THE BANNER. ⚠️ HOW MANY CHILDREN ARE ON THE CARD CHANGES DURING THE FILM and is stated by each shot — this is the only card in the deck whose picture does not stay the same. ⚠️ WHAT THEY WEAR DOES NOT CHANGE: the white shirt every time, in every shot of this card. The card "
       + "is crisp and new-looking in a way the rest of the deck is not." },
 
   { name: "မွေးစာရင်း", en: "The two birth certificates",
@@ -1165,14 +1165,15 @@ export const SCENES = [
     tm: "day", w: ["ကတ်မည်း"],
     g: "⚠️ ကတ်ပုံ ပြောင်းနေပြီ — မနေ့က ကလေးနှစ်ယောက်။ အခု ကလေးသုံးယောက်။ နှစ်ယောက်က အတွင်းမှာ၊ တစ်ယောက်က အပြင်မှာ။",
     p: "Straight down, the black-ground card filling most of the frame on the dark cloth in "
-      + "flat daylight, a tall closed door drawn face on in the middle of it. ⚠️ THERE ARE "
-      + "THREE SMALL FLAT FIGURES OF CHILDREN AT THAT DOOR: ⚠️ TWO OF THEM BEHIND IT, "
-      + "drawn as if seen through the doorway, BOTH IN PLAIN WHITE SHIRTS, ⚠️ AND A THIRD "
-      + "STANDING OUTSIDE IT IN FRONT, CENTRED AND NEARER THE FOOT OF THE CARD. ⚠️ THE THIRD "
-      + "ONE IS DRESSED DIFFERENTLY FROM THE OTHER TWO: a short belted tunic in mustard yellow "
-      + "with three or four dull blue patches sewn on at the hem and one shoulder, a narrow red "
-      + "belt at the waist, bare legs, bare feet, and a small soft cap in the same mustard "
-      + "yellow. Faces are two dots and a line. Even grey light.",
+      + "flat daylight. ⚠️ THE CARD IS THE REFERENCE, DRAWN EXACTLY AS IT IS THERE — dead black "
+      + "ground, the tall panelled wooden door with a small glazed pane in its upper half, "
+      + "plain white border, banner across the foot. ⚠️ ONE THING ON IT IS DIFFERENT, AND IT IS "
+      + "HOW MANY CHILDREN. ⚠️ THERE ARE TWO SMALL FACES AT THE DOOR'S GLAZED PANE NOW, SIDE BY "
+      + "SIDE, both in plain white long-sleeved shirts. ⚠️ THE THIRD CHILD STANDS OUTSIDE THE "
+      + "DOOR WHERE HE ALWAYS STANDS, IN THE SAME PLAIN WHITE LONG-SLEEVED SHIRT, DARK TROUSERS "
+      + "AND BARE FEET — ⚠️ AND HE IS NOW CARRYING A SMALL CLOTH BUNDLE TIED TO THE END OF A "
+      + "STICK OVER ONE SHOULDER, WITH A SINGLE WHITE FLOWER IN HIS OTHER HAND. Flat colour, "
+      + "heavy black outline, simple drawn faces of a few lines each. Even grey light.",
     u: ["မသန္တာ ဖြည်းဖြည်းကောက်လိုက်တယ်။", "THE OTHER။", "ဒါပေမယ့်—", "ကတ်ပုံ ပြောင်းနေပြီ။",
       "မနေ့က—", "တံခါးရှေ့မှာ ကလေးနှစ်ယောက် ရှိတယ်။", "အခု—", "ကလေးသုံးယောက်။",
       "နှစ်ယောက်က တံခါးအတွင်းဘက်မှာ။", "တစ်ယောက်က တံခါးအပြင်မှာ ရပ်နေတယ်။"] },
@@ -1228,14 +1229,17 @@ export const SCENES = [
     tm: "day", cards: true, w: ["ကတ်ထုပ်", "ကတ်မည်း"],
     g: "⚠️ The Sun၊ The Moon၊ The Fool — ကတ်သုံးချပ်လုံး စားပွဲပေါ်မှာ ရှိနေသေးတယ်။",
     p: "Straight down on the dark table cloth in flat daylight. ⚠️ FOUR CARDS LIE FACE UP ON "
-      + "IT AND THE FRAME HOLDS THOSE FOUR AND THE CLOTH. ⚠️ THREE OF THEM ARE CREAM AND DRAWN "
-      + "IN THE DECK'S FLAT HEAVY-OUTLINED STYLE, LYING IN A ROW: a sun with a face in it, a "
-      + "moon with a face between two far towers, and a young figure walking with a bundle on a "
-      + "stick over one shoulder. ⚠️ THE FOURTH LIES JUST BELOW THEM AND ITS GROUND IS DEAD "
-      + "BLACK — one dark card against three cream ones, plainly a different colour from "
-      + "everything else on the cloth. ⚠️ ON THE BLACK ONE, THE DRAWN DOOR WITH THREE SMALL "
-      + "FLAT CHILD FIGURES AT IT: TWO BEHIND IT IN WHITE SHIRTS AND ONE OUT IN FRONT IN A "
-      + "MUSTARD YELLOW PATCHED TUNIC AND CAP. Even grey light, shadowless.",
+      + "IT AND THE FRAME HOLDS THOSE FOUR AND THE CLOTH. ⚠️ THREE ARE CREAM AND DRAWN IN THE "
+      + "DECK'S FLAT HEAVY-OUTLINED STYLE, LYING IN A ROW: a large sun with a face in it above "
+      + "a child with its arms open; a pale moon with a face above a straight path running "
+      + "between two far grey towers; and a young traveller in a patterned tunic walking with a "
+      + "bundle on a stick over one shoulder and a white flower in his free hand, a small white "
+      + "dog at his heel. ⚠️ THE FOURTH LIES JUST BELOW THEM AND ITS GROUND IS DEAD BLACK — one "
+      + "dark card among three cream ones. ⚠️ ON THE BLACK ONE, THE WOODEN DOOR WITH TWO SMALL "
+      + "FACES AT ITS GLAZED PANE AND ONE CHILD STANDING OUTSIDE IT, ALL THREE IN PLAIN WHITE "
+      + "LONG-SLEEVED SHIRTS — ⚠️ AND THAT ONE CHILD CARRIES A BUNDLE ON A STICK AND A WHITE "
+      + "FLOWER, THE SAME TWO THINGS THE TRAVELLER ON THE CREAM CARD CARRIES. Even grey light, "
+      + "shadowless.",
     u: ["မသန္တာ စားပွဲပေါ်က ကတ်ကို ပြန်ကြည့်တယ်။", "ကလေးသုံးယောက်။", "ပြီးတော့—",
       "အခုမှ သူ သတိထားမိတယ်။", "The Sun။ The Moon။ The Fool။", "အဲဒီကတ်သုံးချပ်လုံး—",
       "စားပွဲပေါ်မှာ ရှိနေသေးတယ်။"] },
@@ -1244,13 +1248,14 @@ export const SCENES = [
     w: ["ကတ်မည်း"],
     g: "⚠️ ကလေးသုံးယောက်ထဲမှာ The Sun ရဲ့ကလေးလည်း မရှိဘူး။ The Moon ရဲ့ကလေးလည်း မရှိဘူး။ အလယ်က တတိယကလေးကသာ The Fool ကတ်ထဲက အဝတ်အစားနဲ့ တစ်ပုံစံတည်း။",
     p: "Tight insert straight down on the lower part of the black card in flat daylight, ⚠️ "
-      + "HOLDING THE ONE SMALL FLAT FIGURE THAT STANDS OUT IN FRONT OF THE DRAWN DOOR, filling "
-      + "most of the frame. ⚠️ HE WEARS A SHORT BELTED TUNIC IN MUSTARD YELLOW WITH THREE OR "
-      + "FOUR DULL BLUE PATCHES SEWN ON AT THE HEM AND ONE SHOULDER, a narrow red belt at the "
-      + "waist, bare legs, bare feet, and a small soft cap in the same mustard yellow. ⚠️ HE IS "
-      + "DRAWN FLAT IN HEAVY BLACK OUTLINE ON THE DEAD BLACK GROUND, his face two dots and a "
-      + "line. ⚠️ THE FOOT OF THE DRAWN DOOR AND THE PLAIN WHITE CARD BORDER SIT AT THE EDGES "
-      + "OF FRAME, SOFT. Even grey light.",
+      + "HOLDING THE ONE SMALL CHILD WHO STANDS OUTSIDE THE DRAWN DOOR, filling most of the "
+      + "frame. ⚠️ HE IS IN A PLAIN WHITE LONG-SLEEVED SHIRT, DARK TROUSERS AND BARE FEET, "
+      + "drawn flat in heavy black outline on the dead black ground, his face a few simple "
+      + "lines. ⚠️ OVER ONE SHOULDER HE CARRIES A SMALL CLOTH BUNDLE TIED TO THE END OF A "
+      + "STICK, AND IN HIS OTHER HAND HE HOLDS A SINGLE WHITE FLOWER. ⚠️ THE BUNDLE AND THE "
+      + "FLOWER ARE THE LARGEST THINGS IN THE FRAME AFTER THE CHILD HIMSELF. ⚠️ THE EDGE OF THE "
+      + "DRAWN DOOR AND THE PLAIN WHITE CARD BORDER SIT AT THE EDGES OF FRAME, SOFT. Even grey "
+      + "light.",
     u: ["ဒါပေမယ့်—", "THE OTHER ကတ်ထဲက ကလေးသုံးယောက်ထဲမှာ—", "The Sun ရဲ့ကလေးလည်း မရှိဘူး။",
       "The Moon ရဲ့ကလေးလည်း မရှိဘူး။", "အလယ်မှာ ရပ်နေတဲ့ တတိယကလေးကသာ—",
       "The Fool ကတ်ထဲက ကလေးဝတ်ထားတဲ့ အဝတ်အစားနဲ့ တစ်ပုံစံတည်း။"] },
