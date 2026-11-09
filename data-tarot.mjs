@@ -1164,16 +1164,19 @@ export const SCENES = [
   { t: "Now There Are Three Children", c: [[1, "bigstinger"]], k: "card",
     tm: "day", w: ["ကတ်မည်း"],
     g: "⚠️ ကတ်ပုံ ပြောင်းနေပြီ — မနေ့က ကလေးနှစ်ယောက်။ အခု ကလေးသုံးယောက်။ နှစ်ယောက်က အတွင်းမှာ၊ တစ်ယောက်က အပြင်မှာ။",
-    p: "Straight down, the black-ground card filling most of the frame on the dark cloth in "
-      + "flat daylight. ⚠️ THE CARD IS THE REFERENCE, DRAWN EXACTLY AS IT IS THERE — dead black "
-      + "ground, the tall panelled wooden door with a small glazed pane in its upper half, "
-      + "plain white border, banner across the foot. ⚠️ ONE THING ON IT IS DIFFERENT, AND IT IS "
-      + "HOW MANY CHILDREN. ⚠️ THERE ARE TWO SMALL FACES AT THE DOOR'S GLAZED PANE NOW, SIDE BY "
-      + "SIDE, both in plain white long-sleeved shirts. ⚠️ THE THIRD CHILD STANDS OUTSIDE THE "
-      + "DOOR WHERE HE ALWAYS STANDS, IN THE SAME PLAIN WHITE LONG-SLEEVED SHIRT, DARK TROUSERS "
-      + "AND BARE FEET — ⚠️ AND HE IS NOW CARRYING A SMALL CLOTH BUNDLE TIED TO THE END OF A "
-      + "STICK OVER ONE SHOULDER, WITH A SINGLE WHITE FLOWER IN HIS OTHER HAND. Flat colour, "
-      + "heavy black outline, simple drawn faces of a few lines each. Even grey light.",
+    p: "Straight down, the black-ground card lying on the dark cloth in flat daylight. ⚠️ THIS "
+      + "SHOT MUST SHOW THREE CHILDREN ON THE CARD: TWO BEHIND THE DOOR AND ONE IN FRONT OF IT. "
+      + "⚠️ THE TWO BEHIND IT SHARE THE DOOR'S ONE SMALL GLAZED PANE — two heads and two sets "
+      + "of shoulders crowded into that single pane side by side, one of them a little higher "
+      + "and a little behind the other, both in plain white long-sleeved shirts, both faces "
+      + "turned out through the glass. ⚠️ THE PANE IS ONLY JUST WIDE ENOUGH FOR THE PAIR OF "
+      + "THEM AND THEY FILL IT EDGE TO EDGE. ⚠️ THE THIRD CHILD STANDS OUTSIDE THE DOOR at the "
+      + "left of the card, in the same plain white long-sleeved shirt, dark trousers and bare "
+      + "feet, ⚠️ CARRYING A SMALL CLOTH BUNDLE TIED TO THE END OF A STICK OVER ONE SHOULDER "
+      + "AND A SINGLE WHITE FLOWER IN HIS OTHER HAND. The reference supplies the dead black "
+      + "ground, the tall panelled wooden door, the white border and the banner; this shot "
+      + "supplies how many children are at the pane. Flat colour, heavy black outline, simple "
+      + "drawn faces of a few lines each. Even grey light.",
     u: ["မသန္တာ ဖြည်းဖြည်းကောက်လိုက်တယ်။", "THE OTHER။", "ဒါပေမယ့်—", "ကတ်ပုံ ပြောင်းနေပြီ။",
       "မနေ့က—", "တံခါးရှေ့မှာ ကလေးနှစ်ယောက် ရှိတယ်။", "အခု—", "ကလေးသုံးယောက်။",
       "နှစ်ယောက်က တံခါးအတွင်းဘက်မှာ။", "တစ်ယောက်က တံခါးအပြင်မှာ ရပ်နေတယ်။"] },
@@ -1235,9 +1238,10 @@ export const SCENES = [
       + "between two far grey towers; and a young traveller in a patterned tunic walking with a "
       + "bundle on a stick over one shoulder and a white flower in his free hand, a small white "
       + "dog at his heel. ⚠️ THE FOURTH LIES JUST BELOW THEM AND ITS GROUND IS DEAD BLACK — one "
-      + "dark card among three cream ones. ⚠️ ON THE BLACK ONE, THE WOODEN DOOR WITH TWO SMALL "
-      + "FACES AT ITS GLAZED PANE AND ONE CHILD STANDING OUTSIDE IT, ALL THREE IN PLAIN WHITE "
-      + "LONG-SLEEVED SHIRTS — ⚠️ AND THAT ONE CHILD CARRIES A BUNDLE ON A STICK AND A WHITE "
+      + "dark card among three cream ones. ⚠️ THE BLACK CARD CARRIES THREE CHILDREN IN ALL: TWO "
+      + "OF THEM CROWDED TOGETHER INTO THE ONE SMALL GLAZED PANE OF THE DRAWN DOOR, side by "
+      + "side and filling it, AND A THIRD STANDING OUTSIDE THE DOOR, all three in plain white "
+      + "long-sleeved shirts. ⚠️ THE ONE OUTSIDE CARRIES A BUNDLE ON A STICK AND A WHITE "
       + "FLOWER, THE SAME TWO THINGS THE TRAVELLER ON THE CREAM CARD CARRIES. Even grey light, "
       + "shadowless.",
     u: ["မသန္တာ စားပွဲပေါ်က ကတ်ကို ပြန်ကြည့်တယ်။", "ကလေးသုံးယောက်။", "ပြီးတော့—",
