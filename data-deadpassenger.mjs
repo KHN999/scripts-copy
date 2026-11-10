@@ -1673,6 +1673,16 @@ export const SCENES = [
       + "his cheek. The plain wall behind him holds nothing at all.",
     u: [
       "ဒီတစ်ခါတော့ မေသက်ရဲ့အသံ မဟုတ်ဘူး။",
+      /* ⚠️ THIS LINE CARRIES A `say` IN THE LAB. A bare noun phrase naming a
+         voice — "the voice of an elderly woman" — is heard as an instruction to
+         PERFORM an old woman, and came back 400 PROHIBITED_CONTENT. The words stay
+         as written because they are the caption and the fragment is the rhythm of
+         this board; the direction goes in `say`, which is what is spoken:
+         "Read in a calm, low adult male narrator voice. Do not imitate an old
+         woman. Say only this line: " + the line. `u` here is strings only, so the
+         `say` lives in the lab — and survives a push, because push-board keeps the
+         lab's units. Do not write the direction into the text: it burns into the
+         subtitle and makes the classifier surer it is an impersonation request. */
       "အသက်ကြီးတဲ့ အမျိုးသမီးတစ်ယောက်ရဲ့အသံ။",
       "“သား… ကျေးဇူးတင်ပါတယ်နော်…”",
     ] },
