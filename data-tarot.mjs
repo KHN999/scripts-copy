@@ -1250,7 +1250,7 @@ export const SCENES = [
 
   { t: "Only the Third One Matches", k: "insert", tm: "day",
     w: ["ကတ်မည်း"],
-    g: "⚠️ ကလေးသုံးယောက်ထဲမှာ The Sun ရဲ့ကလေးလည်း မရှိဘူး။ The Moon ရဲ့ကလေးလည်း မရှိဘူး။ အလယ်က တတိယကလေးကသာ The Fool ကတ်ထဲက အဝတ်အစားနဲ့ တစ်ပုံစံတည်း။",
+    g: "⚠️ ကလေးသုံးယောက်ထဲမှာ The Sun ရဲ့ကလေးလည်း မရှိဘူး။ The Moon ရဲ့ကလေးလည်း မရှိဘူး။ တံခါးအပြင်က တတိယကလေးကသာ The Fool ရဲ့အထုပ်နဲ့ ပန်းဖြူကို ကိုင်ထားတယ်။",
     p: "Tight insert straight down on the lower part of the black card in flat daylight, ⚠️ "
       + "HOLDING THE ONE SMALL CHILD WHO STANDS OUTSIDE THE DRAWN DOOR, filling most of the "
       + "frame. ⚠️ HE IS IN A PLAIN WHITE LONG-SLEEVED SHIRT, DARK TROUSERS AND BARE FEET, "
@@ -1260,9 +1260,13 @@ export const SCENES = [
       + "FLOWER ARE THE LARGEST THINGS IN THE FRAME AFTER THE CHILD HIMSELF. ⚠️ THE EDGE OF THE "
       + "DRAWN DOOR AND THE PLAIN WHITE CARD BORDER SIT AT THE EDGES OF FRAME, SOFT. Even grey "
       + "light.",
+    /* The Fool has no child on it — he is a grown traveller — and the Sun's
+     child wears the same white shirt this one does, so clothes single out
+     nobody. The bundle and the flower are the Fool's alone, and shot 89
+     already plants them. The match is what he carries. */
     u: ["ဒါပေမယ့်—", "THE OTHER ကတ်ထဲက ကလေးသုံးယောက်ထဲမှာ—", "The Sun ရဲ့ကလေးလည်း မရှိဘူး။",
-      "The Moon ရဲ့ကလေးလည်း မရှိဘူး။", "အလယ်မှာ ရပ်နေတဲ့ တတိယကလေးကသာ—",
-      "The Fool ကတ်ထဲက ကလေးဝတ်ထားတဲ့ အဝတ်အစားနဲ့ တစ်ပုံစံတည်း။"] },
+      "The Moon ရဲ့ကလေးလည်း မရှိဘူး။", "တံခါးအပြင်မှာ ရပ်နေတဲ့ တတိယကလေးကသာ—",
+      "ပုခုံးပေါ်မှာ အထုပ်၊ လက်ထဲမှာ ပန်းဖြူ— The Fool ကတ်ထဲက ခရီးသွားနဲ့ တစ်ပုံစံတည်း။"] },
 
   { t: "She Counts Them First Now", c: [[1, "bigstinger"]], k: "insert", tm: "day",
     cards: true, w: ["ကတ်ထုပ်", "မသန္တာ"],
