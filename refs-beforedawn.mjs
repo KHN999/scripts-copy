@@ -214,6 +214,46 @@ export const PROPS = [
       + "SCRATCHED AND CRAZED WITH AGE and two small black chips show the iron through at the rim. "
       + "⚠️ NOTHING ELSE IS ON THE PLATE. Flat even light." },
 
+  /**
+   * ⚠️ ADDED FOR EPISODE 3, AND IT OUTLIVES EPISODE 3.
+   *
+   * Thet Mon found this in her pot during game 1 and it is why Min Khant died.
+   * The last beat of episode 3 is the puppet saying it did not put it there —
+   * so the paper is still in Thiha's hand going into game 4 and the question of
+   * who wrote it is the season's spine. It gets a plate because it is handled,
+   * opened and read across a dozen shots and it must be the same piece of paper
+   * every time.
+   *
+   * ⚠️ IT NEVER SPELLS. The generator renders Burmese as something that is not
+   * Burmese, and the two lines on it are the pivot of the episode. They stay
+   * soft marks in every frame and the narration reads them aloud.
+   */
+  { name: "စာရွက်", en: "The folded note — Game 3",
+    prompt:
+      "⚠️ ONE SMALL SQUARE OF THIN WHITE PAPER ABOUT THE SIZE OF A PALM, OPENED OUT FLAT AND "
+      + "PHOTOGRAPHED STRAIGHT DOWN, filling the frame. ⚠️ IT HAS BEEN FOLDED INTO QUARTERS AND "
+      + "THE TWO CREASES STAND UP AS SOFT RIDGES ACROSS IT, the paper furred along the folds and "
+      + "grubby at one corner from being carried in a pocket. ⚠️ TWO SHORT LINES OF SMALL DARK "
+      + "BURMESE HANDWRITING RUN ACROSS THE MIDDLE OF IT — ⚠️ THE WRITING STAYS SOFT AND SLIGHTLY "
+      + "OUT OF FOCUS AND READS AS MARKS RATHER THAN AS LEGIBLE WORDS. ⚠️ THE REST OF THE SHEET "
+      + "IS PLAIN WHITE PAPER. Flat even light, a soft shadow in the creases." },
+
+  /**
+   * ⚠️ NINE LEAVES, AND THE NUMBER IS THE HEAD COUNT.
+   *
+   * Nine people are alive when the vote is called, so nine leaves appear. The
+   * plate is the blank set as it arrives on the table; what gets written on
+   * them is stated per shot.
+   */
+  { name: "ထန်းရွက်မဲ", en: "The palm-leaf ballots — Game 3",
+    prompt:
+      "⚠️ NINE SHORT STRIPS OF DRIED PALM LEAF, each about the length of a hand and two fingers "
+      + "wide, LYING IN A LOOSE ROW ON DARK WORN TEAK and photographed straight down, filling the "
+      + "frame. ⚠️ THEY ARE PALE HONEY-BROWN, DRY AND SLIGHTLY CURLED AT THE ENDS, cut square "
+      + "across and all the same length. ⚠️ THE FACE OF EACH LEAF IS PLAIN, EVEN AND READY TO BE "
+      + "WRITTEN ON. ⚠️ FOUR OR FIVE SHORT STICKS OF BLACK CHARCOAL LIE BESIDE THEM ON THE WOOD, "
+      + "matt and powdery. Warm low lamplight across the leaves, soft shadow under each one." },
+
   { name: "ရှင်လောင်းထီး", en: "The novice's umbrella — Game 4",
     prompt:
       "⚠️ ONE TRADITIONAL MYANMAR CEREMONIAL SHINPYU UMBRELLA, closed and standing upright against "
@@ -386,12 +426,28 @@ export const TIME = {
     + "even, the village whole and lived in.",
 };
 
+/**
+ * ⚠️ SCOPE AN EMPTINESS TO A PLACE. A LOOSE ONE EMPTIES THE ROOM THE SHOT IS IN.
+ *
+ * This clause used to read "⚠️ THE VILLAGE IS FULLY PREPARED BUT COMPLETELY
+ * EMPTY: lamps lit, food laid out, nobody living in it." It was written about
+ * the village having no residents, and it is true. But it rides on every shot
+ * of every episode, including the hundred and ten of episode 3 that happen at
+ * one table with ten people sitting round it, and the generator has no way to
+ * know the sentence was meant about the lanes outside. It applied it to the
+ * room it was drawing: the refectory came back with the long table bare and
+ * two men alone in a black hall, in thirty shots.
+ *
+ * ⚠️ THE FIX IS TO NAME WHAT IS EMPTY, NOT TO SOFTEN IT. The lanes, houses
+ * and yards have nobody in them; whoever a shot puts in a room is in that room.
+ */
 export const CONT =
   "Continuity: an old Myanmar village with no electricity, one night in 2026. Teak posts, "
   + "split-bamboo fencing, corrugated and thatch roofs, packed earth, clay and enamel. ⚠️ THE "
   + "TWELVE STRANGERS ARE IN MODERN EVERYDAY BURMESE CLOTHES AND STAY IN THEM ALL NIGHT — they "
-  + "must never be dressed like the village, and that contrast is deliberate. ⚠️ THE VILLAGE IS "
-  + "FULLY PREPARED BUT COMPLETELY EMPTY: lamps lit, food laid out, nobody living in it. ⚠️ "
+  + "must never be dressed like the village, and that contrast is deliberate. ⚠️ THE LANES, "
+  + "HOUSES AND YARDS OF THE VILLAGE OUTSIDE ARE LIT AND LAID OUT AND THE VILLAGE'S OWN PEOPLE "
+  + "ARE LONG GONE FROM THEM. ⚠️ "
   + "NOTHING IS DECORATED FOR EFFECT — no mist, no candles in rings, no symbols drawn anywhere.";
 
 /**
