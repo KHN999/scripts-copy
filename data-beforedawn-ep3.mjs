@@ -195,13 +195,24 @@ const CONT_PLATES =
  * that holds the shut doors or the tenth stool, where THERE IS NOBODY IN THE
  * PICTURE is the point. A flat "ten people are in this room" would have fought
  * those, and would also have resurrected the dead as the night went on.
+ *
+ * ⚠️ THE FIRST VERSION SAID THE OTHERS SAT "BEHIND AND BESIDE" THE SUBJECT, AND
+ * THAT BUILT A SECOND TABLE. On a two shot taken across this table there is no
+ * "behind" that is still on it, so Flow resolved the instruction the only way
+ * it could: another table further down the hall, with strangers at it in
+ * village clothes. Six shots came back that way. Direction has to be given
+ * along the one table — further along it, left and right, running away to the
+ * far end — and the room is told in the same breath that it holds exactly one.
  */
 const CONT_ROOM =
-  " ⚠️ THIS HALL IS A ROOM WITH PEOPLE IN IT. EVERY OTHER PERSON SEATED AT THE TABLE "
-  + "STAYS IN PLACE ALONG IT, BEHIND AND BESIDE WHOEVER THIS SHOT IS ON, THEIR "
-  + "SHOULDERS, HANDS AND LOWERED FACES DIM AND SOFT-FOCUSED AT THE EDGE OF THE LAMPLIGHT. "
-  + "⚠️ THE BLACK IN THIS HALL BELONGS TO THE CEILING, THE TWO END WALLS AND THE CORNERS, "
-  + "AND THE LENGTH OF THE TABLE STAYS LIT ALL THE WAY DOWN.";
+  " ⚠️ THERE IS EXACTLY ONE TABLE IN THIS ROOM, AND EVERY PERSON, PLATE AND LAMP IN THE "
+  + "FRAME BELONGS TO IT. ⚠️ EVERY OTHER PERSON SEATED AT THAT TABLE IS FURTHER ALONG THAT "
+  + "SAME TABLE, TO THE LEFT AND RIGHT OF WHOEVER THIS SHOT IS ON AND RUNNING AWAY TOWARDS THE "
+  + "FAR END OF IT, THEIR SHOULDERS AND LOWERED FACES DIM AND SOFT-FOCUSED AT THE EDGE OF THE "
+  + "LAMPLIGHT, AND THEY WEAR THE SAME MODERN EVERYDAY BURMESE CLOTHES AS THE REST OF THE GROUP. "
+  + "⚠️ THE FLOOR BEYOND THE FAR END OF THAT TABLE IS BARE TEAK AND THE AIR ABOVE IT IS "
+  + "BLACK. ⚠️ THE BLACK IN THIS HALL BELONGS TO THE CEILING, THE TWO END WALLS AND THE "
+  + "CORNERS, AND THE LENGTH OF THE TABLE STAYS LIT ALL THE WAY DOWN.";
 
 /**
  * ⚠️ THE TENTH PLACE IS AN EMPTY PLACE AND THE CAMERA NEVER FINDS ANYBODY IN IT.
@@ -508,12 +519,13 @@ export const SCENES = [
     hall: true, plates: true, count: true, seat: true,
     w: ["သီဟ", "နန္ဒာ", "ကိုဟန်ဇော်", "သက်မွန်", "ဦးဘဦး", "ရဲအောင်"],
     g: "ခေါင်းလောင်းသံတစ်ချက် မြည်လာတယ်။ တတိယပွဲ စတင်သွားပြီ။",
-    p: "From above head height looking down across the long table. ⚠️ NINE PEOPLE ARE SEATED ALONG "
-      + "IT ON NINE OF THE TEN STOOLS, EACH ONE ALONE ON A STOOL WITH A PLATE IN FRONT OF THEM, "
-      + "every one of them complete and separated from the next by clear space. ⚠️ THE TENTH "
-      + "STOOL STANDS DRAWN BACK AND EMPTY WITH ITS PLATE ON THE TABLE IN FRONT OF IT. ⚠️ THE "
-      + "LAMPS RUN DOWN THE CENTRE OF THE TABLE BETWEEN THE TWO ROWS OF PLATES. ⚠️ EVERY HEAD IS "
-      + "UP AND NOBODY IS EATING. ⚠️ THE FLOOR AND THE ENDS OF THE ROOM ARE BLACK.",
+    p: "From above head height looking down across the long table. ⚠️ NINE PEOPLE ARE SEATED "
+      + "ALONG THAT SAME TABLE ON NINE OF THE TEN STOOLS, EACH ONE ALONE ON A STOOL WITH A "
+      + "PLATE IN FRONT OF THEM, every one of them complete and separated from the next by "
+      + "clear space. ⚠️ THE TENTH STOOL STANDS DRAWN BACK AND EMPTY WITH ITS PLATE ON THE "
+      + "TABLE IN FRONT OF IT. ⚠️ THE LAMPS RUN DOWN THE CENTRE OF THE TABLE BETWEEN THE TWO "
+      + "ROWS OF PLATES. ⚠️ EVERY HEAD IS UP AND NOBODY IS EATING. ⚠️ THE FLOOR AND THE ENDS "
+      + "OF THE ROOM ARE BLACK.",
     u: ["ခေါင်းလောင်းသံတစ်ချက် မြည်လာတယ်။", "တတိယပွဲ စတင်သွားပြီ။",
       "ကျွန်တော်တို့အားလုံး စားပွဲမှာ ထိုင်လိုက်ကြတယ်။"] },
 
@@ -577,7 +589,7 @@ export const SCENES = [
       "ကိုဟန်ဇော်က ချက်ချင်း ရဲအောင်ဘက်ကို လှည့်ကြည့်တယ်။"] },
 
   { t: "You Were By the Pots", l: "ဆွမ်းစားဆောင်", k: "two", tm: "table", hall: true,
-    w: ["ကိုဟန်ဇော်", "ရဲအောင်"],
+    w: ["ကိုဟန်ဇော်", "ရဲအောင်", "သီဟ", "နန္ဒာ", "ဦးဘဦး"],
     g: "“အဲဒီအချိန်မှာ မင်းက အိုးတွေနားမှာ ရှိနေတာမဟုတ်လား?”",
     p: "Two shot at table height across the long table, holding Ko Han Zaw on one side and "
       + "Ye Aung on the other, both seated, both in profile and facing each other. ⚠️ BOTH ARE "
@@ -585,8 +597,9 @@ export const SCENES = [
       + "BETWEEN THEM. ⚠️ KO HAN ZAW HAS TURNED HIS WHOLE UPPER BODY TOWARDS THE OTHER MAN AND "
       + "HIS MOUTH IS OPEN. ⚠️ YE AUNG'S BROWS ARE DRAWN DOWN AND HIS MOUTH IS SHUT. ⚠️ A "
       + "WHITE ENAMEL PLATE OF RICE WITH A SPOON BESIDE IT STANDS ON THE TABLE IN FRONT OF "
-      + "EACH OF THEM. ⚠️ THE TABLE RUNS ON PAST BOTH OF THEM AND THE REST OF THE GROUP IS "
-      + "SEATED ALONG IT BEHIND THEM, DIM AND SOFT-FOCUSED IN THE FALLING LAMPLIGHT.",
+      + "EACH OF THEM. ⚠️ THE ONE LONG TABLE CONTINUES PAST BOTH OF THEM AND THIHA, NANDA AND "
+      + "U BA OO ARE SEATED IN THEIR OWN PLACES ALONG THAT SAME TABLE BEHIND THEM, DIM AND "
+      + "SOFT-FOCUSED IN THE FALLING LAMPLIGHT.",
     u: ["“အဲဒီအချိန်မှာ မင်းက အိုးတွေနားမှာ ရှိနေတာမဟုတ်လား?”", "ရဲအောင်က မျက်မှောင်ကြုတ်လိုက်တယ်။",
       "“ဘာဆိုလိုတာလဲ?”"] },
 
@@ -598,8 +611,9 @@ export const SCENES = [
       + "HIS MOUTH IS WIDE OPEN AND HIS EYES ARE FIXED ON SOMEBODY ACROSS THE TABLE PAST THE "
       + "LENS. ⚠️ THE STUBBLE ALONG HIS JAW AND THE OPEN BLUE-AND-WHITE CHECKED SHIRT OVER THE "
       + "WHITE VEST. ⚠️ ONE LAMP FLAME BURNS BRIGHT AND OUT OF FOCUS IN THE LOWER FRAME BESIDE "
-      + "THE WHITE RIM OF HIS OWN PLATE OF RICE. ⚠️ BEHIND HIM THE TABLE RUNS ON WITH THE REST "
-      + "OF THE GROUP SEATED ALONG IT, DIM AND SOFT-FOCUSED.",
+      + "THE WHITE RIM OF HIS OWN PLATE OF RICE. ⚠️ BEHIND HIM THE ONE LONG TABLE CONTINUES "
+      + "WITH ITS LINE OF RICE PLATES AND LAMPS RUNNING AWAY OUT OF FOCUS, AND THE ROOM BEYOND "
+      + "IT IS BLACK.",
     u: ["“မင်းက ဒေါ်ခင်မာ့အိုးကို လုနေတဲ့သူလေ။ မင်းခန့်ကလည်း မင်းကို တားနေတာ…”",
       "ရဲအောင်က စားပွဲကို လက်နဲ့ရိုက်လိုက်တယ်။"] },
 
@@ -619,7 +633,7 @@ export const SCENES = [
       "ကိုဟန်ဇော်က ပြန်ပြောတယ်။", "“အဲဒါကို ဘယ်သူယုံမှာလဲ!”"] },
 
   { t: "Both of Them on Their Feet", l: "ဆွမ်းစားဆောင်", k: "two", tm: "table", hall: true,
-    w: ["ရဲအောင်", "ကိုဟန်ဇော်"],
+    w: ["ရဲအောင်", "ကိုဟန်ဇော်", "သီဟ", "နန္ဒာ", "သက်မွန်"],
     g: "နှစ်ယောက်သား ထရပ်လိုက်ကြတယ်။",
     p: "Two shot at chest height across the long table, holding Ye Aung on one side and Ko "
       + "Han Zaw on the other, ⚠️ BOTH NOW STANDING UPRIGHT BEHIND THEIR OWN STOOLS WITH THE "
@@ -627,8 +641,9 @@ export const SCENES = [
       + "FACING EACH OTHER AND BOTH MOUTHS ARE OPEN. ⚠️ BOTH STOOLS HAVE BEEN PUSHED BACK AND "
       + "STAND CLEAR OF THE TABLE BEHIND THEM. ⚠️ THEIR FACES ARE LIT IDENTICALLY FROM BELOW. "
       + "⚠️ NEITHER OF THEM IS TOUCHING THE OTHER. ⚠️ THEIR TWO PLATES OF RICE STAND UNTOUCHED "
-      + "ON THE TABLE BELOW THEM. ⚠️ ABOVE THEM THE ROOM GOES BLACK, AND BEHIND THEM THE TABLE "
-      + "RUNS ON WITH THE REST OF THE GROUP STILL SEATED ALONG IT, DIM AND SOFT-FOCUSED.",
+      + "ON THE TABLE BELOW THEM. ⚠️ ABOVE THEM THE ROOM GOES BLACK, AND BEHIND THEM THE ONE "
+      + "LONG TABLE CONTINUES WITH THIHA, NANDA AND THET MON STILL SEATED IN THEIR OWN PLACES "
+      + "ALONG THAT SAME TABLE, DIM AND SOFT-FOCUSED.",
     u: ["“မင်းကရော ဘာလို့ ငါ့ကိုပဲ စွပ်စွဲနေတာလဲ!”", "နှစ်ယောက်သား ထရပ်လိုက်ကြတယ်။",
       "ကျွန်တော် ချက်ချင်း ဝင်တားလိုက်တယ်။"] },
 
@@ -652,8 +667,7 @@ export const SCENES = [
       + "MOUTH SHUT. ⚠️ HIS EYES ARE STEADY AND LOOKING STRAIGHT BACK DOWN THE TABLE. ⚠️ THE "
       + "GREY ZIP JACKET AND THE NEATLY COMBED HAIR. ⚠️ HIS FACE IS LIT FROM BELOW IN EXACTLY "
       + "THE SAME WARM ORANGE AS EVERY OTHER FACE IN THIS ROOM. ⚠️ THE LINE OF RICE PLATES AND "
-      + "LAMPS RUNS AWAY DOWN THE TABLE BETWEEN CAMERA AND HIM WITH THE REST OF THE GROUP "
-      + "SEATED ALONG BOTH SIDES OF IT, DIM AND SOFT-FOCUSED.",
+      + "LAMPS RUNS AWAY DOWN THE TABLE BETWEEN CAMERA AND HIM AND THE ROOM BEYOND IT IS BLACK.",
     u: ["ဘာလို့လဲဆိုတော့ ပထမပွဲတုန်းက ဒေါ်ခင်မာ့အိုးကို အတင်းဆွဲပြီး ခွဲဖို့ ကြိုးစားခဲ့တာ သူပဲ။",
       "ပြီးတော့ ဒုတိယပွဲမှာလည်း ဖြိုးဝေနဲ့ ကိုထွန်းမြတ်ကို သူကိုယ်တိုင် ဖမ်းခဲ့တာ။",
       "လူသုံးယောက်ရဲ့သေဆုံးမှုနဲ့ သူက ဆက်စပ်နေတယ်။"] },
@@ -694,15 +708,16 @@ export const SCENES = [
     u: ["သက်မွန်က ချက်ချင်း ခေါင်းမော့လာတယ်။", "“ကျွန်မကို?”", "နန္ဒာက ခေါင်းညိတ်တယ်။"] },
 
   { t: "Towards the Zayat Post", l: "ဆွမ်းစားဆောင်", k: "two", tm: "table", hall: true,
-    w: ["နန္ဒာ", "သက်မွန်"],
+    w: ["နန္ဒာ", "သက်မွန်", "သီဟ", "ဦးဘဦး", "ကိုဟန်ဇော်"],
     g: "“ဟုတ်တယ်။ အစ်မက ဇရပ်တိုင်ဘက်ကို လျှောက်သွားနေခဲ့တာ…”",
     p: "Two shot at table height across the long table, holding Nanda on one side and Thet "
       + "Mon on the other, both seated, both in profile and facing each other across the "
       + "lamps. ⚠️ BOTH ARE COMPLETE IN FRAME AND BOTH FACES ARE LIT IDENTICALLY FROM BELOW. "
       + "⚠️ NANDA'S MOUTH IS OPEN AND HER EYES ARE STEADY. ⚠️ THET MON'S CHIN HAS DROPPED AND "
       + "HER MOUTH IS SLIGHTLY OPEN. ⚠️ TWO WHITE ENAMEL PLATES OF RICE AND THREE LAMP FLAMES "
-      + "STAND ON THE TABLE BETWEEN THEM. ⚠️ THE TABLE RUNS ON PAST BOTH OF THEM AND THE REST "
-      + "OF THE GROUP IS SEATED ALONG IT BEHIND THEM, DIM AND SOFT-FOCUSED.",
+      + "STAND ON THE TABLE BETWEEN THEM. ⚠️ THE ONE LONG TABLE CONTINUES PAST BOTH OF THEM "
+      + "AND THIHA, U BA OO AND KO HAN ZAW ARE SEATED IN THEIR OWN PLACES ALONG THAT SAME "
+      + "TABLE BEHIND THEM, DIM AND SOFT-FOCUSED.",
     u: ["“ဟုတ်တယ်။ အစ်မက ဇရပ်တိုင်ဘက်ကို လျှောက်သွားနေခဲ့တာ…”", "သက်မွန်ရဲ့မျက်နှာ ပျက်သွားတယ်။",
       "“ကျွန်မက ဒေါ်ခင်မာကို ကူညီဖို့ သွားတာပါ!”"] },
 
@@ -769,17 +784,17 @@ export const SCENES = [
 
   { t: "The Old Man at the End", l: "ဆွမ်းစားဆောင်", k: "end", tm: "table",
     hall: true, plates: true,
-    w: ["ဦးဘဦး"],
+    w: ["ဦးဘဦး", "သီဟ", "နန္ဒာ", "သက်မွန်"],
     g: "ဦးဘဦးက စားပွဲအဆုံးမှာ ခေါင်းငုံ့ပြီး ထိုင်နေတယ်။",
     p: "At table height from one side, holding U Ba Oo seated alone on the last stool at the "
       + "far end of the long table, the table top running away in front of him towards camera "
-      + "with its line of rice plates, spoons and lamps along it and the rest of the group "
-      + "seated down both sides, dim and soft-focused. ⚠️ HIS HEAD IS BOWED AND HIS EYES ARE "
-      + "DOWN ON THE WHITE ENAMEL PLATE OF RICE IN FRONT OF HIM. ⚠️ BOTH HANDS REST ON THE "
-      + "TABLE ON EITHER SIDE OF THE PLATE. ⚠️ HIS FULL WHITE HAIR IS COMBED BACK AND THE "
-      + "OFF-WHITE TAIKPON JACKET IS BUTTONED. ⚠️ ONE LAMP BURNS ON THE TABLE A LITTLE WAY IN "
-      + "FRONT OF HIM AND LIGHTS HIM FROM BELOW. ⚠️ THE WALL AND THE END OF THE ROOM BEHIND "
-      + "HIM ARE SOLID BLACK.",
+      + "with its line of rice plates, spoons and lamps along it and Thiha, Nanda and Thet Mon "
+      + "seated in their own places down both sides, dim and soft-focused. ⚠️ HIS HEAD IS "
+      + "BOWED AND HIS EYES ARE DOWN ON THE WHITE ENAMEL PLATE OF RICE IN FRONT OF HIM. ⚠️ "
+      + "BOTH HANDS REST ON THE TABLE ON EITHER SIDE OF THE PLATE. ⚠️ HIS FULL WHITE HAIR IS "
+      + "COMBED BACK AND THE OFF-WHITE TAIKPON JACKET IS BUTTONED. ⚠️ ONE LAMP BURNS ON THE "
+      + "TABLE A LITTLE WAY IN FRONT OF HIM AND LIGHTS HIM FROM BELOW. ⚠️ THE WALL AND THE END "
+      + "OF THE ROOM BEHIND HIM ARE SOLID BLACK.",
     u: ["ဦးဘဦးက စားပွဲအဆုံးမှာ ခေါင်းငုံ့ပြီး ထိုင်နေတယ်။", "သူ့ရှေ့က ထမင်းပန်းကန်ကိုပဲ စိုက်ကြည့်နေတယ်။",
       "ကျွန်တော် မေးလိုက်တယ်။"] },
 
@@ -791,8 +806,8 @@ export const SCENES = [
       + "THE LENS. ⚠️ HIS MOUTH IS OPEN ON A QUESTION AND HIS EYES ARE PATIENT AND STEADY. ⚠️ "
       + "THE SCAR ABOVE HIS LEFT EYEBROW IS VISIBLE. The slate-grey shirt. ⚠️ A ROW OF SMALL "
       + "LAMP FLAMES AND THE WHITE RIMS OF THE RICE PLATES RUN OUT OF FOCUS ALONG THE BOTTOM "
-      + "OF FRAME BESIDE HIM. ⚠️ BEHIND HIM THE TABLE RUNS ON WITH THE REST OF THE GROUP "
-      + "SEATED ALONG IT, DIM AND SOFT-FOCUSED.",
+      + "OF FRAME BESIDE HIM. ⚠️ BEHIND HIM THE ONE LONG TABLE CONTINUES WITH ITS LINE OF RICE "
+      + "PLATES AND LAMPS RUNNING AWAY OUT OF FOCUS, AND THE ROOM BEYOND IT IS BLACK.",
     u: ["“ဦးလေး… အဲဒီအချိန်မှာ ဘာတွေမြင်ခဲ့လဲ?”", "သူက ခေါင်းမော့လာတယ်။"] },
 
   { t: "I Saw Nothing", l: "ဆွမ်းစားဆောင်", k: "face", tm: "table", hall: true,
@@ -913,16 +928,16 @@ export const SCENES = [
       "“မင်းက ငါ့ကို တမင်စွပ်စွဲနေတာပဲ!”"] },
 
   { t: "Everybody Saw You", l: "ဆွမ်းစားဆောင်", k: "two", tm: "table", hall: true,
-    w: ["ရဲအောင်", "ကိုဟန်ဇော်"],
+    w: ["ရဲအောင်", "ကိုဟန်ဇော်", "သီဟ", "နန္ဒာ", "ဦးဘဦး"],
     g: "“မင်းကရော ဒုတိယပွဲမှာ ထွန်းမြတ်ကို ငါ့ဆီ ထိုးကျွေးခဲ့တာ မဟုတ်ဘူးလား!”",
     p: "Two shot at chest height across the long table, Ye Aung standing on one side and Ko "
       + "Han Zaw seated on the other, both complete in frame and facing each other over the "
       + "lamps. ⚠️ YE AUNG IS UPRIGHT WITH BOTH HANDS ON THE TABLE EDGE AND HIS MOUTH WIDE "
       + "OPEN. ⚠️ KO HAN ZAW HAS LEANED BACK ON HIS STOOL WITH HIS CHIN DOWN AND HIS MOUTH "
       + "SHUT. ⚠️ BOTH FACES ARE LIT IDENTICALLY FROM BELOW BY THE SAME ROW OF FLAMES. ⚠️ TWO "
-      + "WHITE ENAMEL PLATES OF RICE STAND ON THE TABLE BETWEEN THEM. ⚠️ THE TABLE RUNS ON "
-      + "PAST BOTH OF THEM AND THE REST OF THE GROUP IS SEATED ALONG IT BEHIND THEM, DIM AND "
-      + "SOFT-FOCUSED.",
+      + "WHITE ENAMEL PLATES OF RICE STAND ON THE TABLE BETWEEN THEM. ⚠️ THE ONE LONG TABLE "
+      + "CONTINUES PAST BOTH OF THEM AND THIHA, NANDA AND U BA OO ARE SEATED IN THEIR OWN "
+      + "PLACES ALONG THAT SAME TABLE BEHIND THEM, DIM AND SOFT-FOCUSED.",
     u: ["“မင်း ပထမပွဲမှာ လူသတ်ဖို့ ကြိုးစားခဲ့တာ အားလုံးမြင်တယ်!”",
       "“မင်းကရော ဒုတိယပွဲမှာ ထွန်းမြတ်ကို ငါ့ဆီ ထိုးကျွေးခဲ့တာ မဟုတ်ဘူးလား!”"] },
 
@@ -973,13 +988,14 @@ export const SCENES = [
       + "CAMERA TOWARDS SOMETHING AT THE FAR END OF THE ROOM. ⚠️ HIS MOUTH IS OPEN ON A "
       + "SENTENCE. ⚠️ THE BARE TOP OF HIS OWN STOOL AND HIS OWN PLATE OF RICE ON THE TABLE ARE "
       + "JUST VISIBLE BESIDE HIS HIP AT THE EDGE OF FRAME. ⚠️ THE SCAR ABOVE HIS LEFT EYEBROW "
-      + "IS VISIBLE. The slate-grey shirt tucked into black trousers. ⚠️ BEHIND HIM THE TABLE "
-      + "RUNS ON WITH THE REST OF THE GROUP STILL SEATED ALONG IT, DIM AND SOFT-FOCUSED.",
+      + "IS VISIBLE. The slate-grey shirt tucked into black trousers. ⚠️ BEHIND HIM THE ONE "
+      + "LONG TABLE CONTINUES WITH ITS LINE OF RICE PLATES AND LAMPS RUNNING AWAY OUT OF "
+      + "FOCUS, AND THE ROOM BEYOND IT IS BLACK.",
     u: ["အဲဒီအချိန်မှာ ကျွန်တော် ထိုင်ခုံကနေ ထလိုက်တယ်။", "“ကျွန်တော် တစ်ခု သွားကြည့်ချင်တယ်…”",
       "နန္ဒာက မေးတယ်။", "“ဘာကိုလဲ?”"] },
 
   { t: "Where the Pot Broke", l: "ဆွမ်းစားဆောင်", k: "two", tm: "table", hall: true,
-    w: ["သီဟ", "ရဲအောင်"],
+    w: ["သီဟ", "ရဲအောင်", "နန္ဒာ", "သက်မွန်", "ဦးဘဦး"],
     g: "“ပထမပွဲမှာ မင်းခန့်ရဲ့အိုး ကွဲသွားတဲ့နေရာ…”",
     p: "Two shot at chest height beside the long table, Thiha standing on one side of frame "
       + "and Ye Aung seated on the other, both complete and both lit from below by the lamps "
@@ -987,8 +1003,8 @@ export const SCENES = [
       + "BACK OVER HIS SHOULDER. ⚠️ YE AUNG HAS TURNED ON HIS STOOL AND IS LOOKING OFF TOWARDS "
       + "THE SHUT DOORS AT THE EDGE OF FRAME. ⚠️ BOTH MOUTHS ARE OPEN. ⚠️ THE TABLE, THE WHITE "
       + "PLATES OF RICE AND THE LAMPS RUN ACROSS THE LOWER FRAME BETWEEN THEM. ⚠️ ABOVE THEM "
-      + "THE ROOM GOES BLACK, AND BEHIND THEM THE REST OF THE GROUP IS STILL SEATED ALONG THE "
-      + "TABLE, DIM AND SOFT-FOCUSED.",
+      + "THE ROOM GOES BLACK, AND BEHIND THEM NANDA, THET MON AND U BA OO ARE STILL SEATED IN "
+      + "THEIR OWN PLACES ALONG THAT SAME TABLE, DIM AND SOFT-FOCUSED.",
     u: ["“ပထမပွဲမှာ မင်းခန့်ရဲ့အိုး ကွဲသွားတဲ့နေရာ…”", "ရဲအောင်က တံခါးဘက်ကို ကြည့်တယ်။",
       "“တံခါးပိတ်ထားတယ်လေ…”"] },
 
@@ -1116,21 +1132,21 @@ export const SCENES = [
 
   { t: "The Old Man Stands Up", c: [[1, "stinger"]], l: "ဆွမ်းစားဆောင်", k: "end", tm: "table",
     hall: true, plates: true,
-    w: ["ဦးဘဦး"],
+    w: ["ဦးဘဦး", "သီဟ", "နန္ဒာ", "သက်မွန်"],
     g: "⚠️ **“တော်ကြပါတော့ကွာ…”**",
     p: "At table height from one side, holding U Ba Oo at the far end of the long table, ⚠️ "
       + "NOW STANDING UPRIGHT BEHIND HIS STOOL WITH THE TABLE RUNNING AWAY IN FRONT OF HIM "
-      + "TOWARDS CAMERA, ITS LINE OF RICE PLATES, SPOONS AND LAMPS ALONG IT AND THE REST OF "
-      + "THE GROUP SEATED DOWN BOTH SIDES, DIM AND SOFT-FOCUSED. ⚠️ HIS STOOL HAS BEEN PUSHED "
-      + "BACK AND STANDS CLEAR BEHIND HIM. ⚠️ BOTH HIS HANDS ARE ON THE TABLE EDGE AND HIS "
-      + "HEAD IS UP. ⚠️ HIS MOUTH IS OPEN. ⚠️ THE FULL WHITE HAIR, THE LONG LINED FACE, THE "
-      + "BUTTONED OFF-WHITE TAIKPON OVER THE BROWN PASOE. ⚠️ THE ROW OF LAMPS DOWN THE TABLE "
-      + "LIGHTS HIM FROM BELOW AND THE END OF THE ROOM BEHIND HIM IS BLACK.",
+      + "TOWARDS CAMERA, ITS LINE OF RICE PLATES, SPOONS AND LAMPS ALONG IT AND THIHA, NANDA "
+      + "AND THET MON SEATED IN THEIR OWN PLACES DOWN BOTH SIDES, DIM AND SOFT-FOCUSED. ⚠️ HIS "
+      + "STOOL HAS BEEN PUSHED BACK AND STANDS CLEAR BEHIND HIM. ⚠️ BOTH HIS HANDS ARE ON THE "
+      + "TABLE EDGE AND HIS HEAD IS UP. ⚠️ HIS MOUTH IS OPEN. ⚠️ THE FULL WHITE HAIR, THE LONG "
+      + "LINED FACE, THE BUTTONED OFF-WHITE TAIKPON OVER THE BROWN PASOE. ⚠️ THE ROW OF LAMPS "
+      + "DOWN THE TABLE LIGHTS HIM FROM BELOW AND THE END OF THE ROOM BEHIND HIM IS BLACK.",
     u: ["အဲဒီအချိန် ဦးဘဦးက ရုတ်တရက် ထရပ်လိုက်တယ်။", "“တော်ကြပါတော့ကွာ…”",
       "ကျွန်တော် သူ့ကို လှည့်ကြည့်လိုက်တယ်။"] },
 
   { t: "He Was Looking at Her", l: "ဆွမ်းစားဆောင်", k: "two", tm: "table", hall: true,
-    w: ["ဦးဘဦး", "သက်မွန်"],
+    w: ["ဦးဘဦး", "သက်မွန်", "သီဟ", "နန္ဒာ", "ရဲအောင်"],
     g: "ဦးဘဦးက သက်မွန်ကို ကြည့်နေတယ်။",
     p: "Two shot at table height along one side of the table, U Ba Oo standing at the far "
       + "end in the back of frame and Thet Mon seated nearer the camera, ⚠️ BOTH COMPLETE IN "
@@ -1138,8 +1154,8 @@ export const SCENES = [
       + "HEAD IS TURNED DOWN THE TABLE AND HIS EYES ARE ON HER. ⚠️ THET MON IS FACING FORWARD "
       + "AND HAS NOT SEEN HIM LOOK. ⚠️ BOTH FACES ARE LIT FROM BELOW BY THE SAME ROW OF "
       + "FLAMES, HERS BRIGHTER BECAUSE SHE IS NEARER. ⚠️ THE RICE PLATES AND LAMPS STAND ALONG "
-      + "THE TABLE BETWEEN THEM AND THE REST OF THE GROUP IS SEATED DOWN BOTH SIDES OF IT, DIM "
-      + "AND SOFT-FOCUSED, WITH THE WALLS BEYOND THEM BLACK.",
+      + "THE TABLE BETWEEN THEM AND THIHA, NANDA AND YE AUNG ARE SEATED IN THEIR OWN PLACES "
+      + "DOWN BOTH SIDES OF IT, DIM AND SOFT-FOCUSED, WITH THE WALLS BEYOND THEM BLACK.",
     u: ["ဦးဘဦးက သက်မွန်ကို ကြည့်နေတယ်။", "ပြီးတော့ ကျွန်တော်တို့ဘက်ကို လှည့်လာတယ်။"] },
 
   { t: "Do You Want the Truth", l: "ဆွမ်းစားဆောင်", k: "face", tm: "table", hall: true,
@@ -1179,7 +1195,7 @@ export const SCENES = [
       "“ဦးလေး!”"] },
 
   { t: "Forgive Me, Daughter", l: "ဆွမ်းစားဆောင်", k: "two", tm: "table", hall: true,
-    w: ["ဦးဘဦး", "သက်မွန်"],
+    w: ["ဦးဘဦး", "သက်မွန်", "သီဟ", "နန္ဒာ", "ရဲအောင်"],
     g: "“တောင်းပန်ပါတယ် သမီးရယ်…”",
     p: "Two shot at chest height along the table, U Ba Oo standing at the far end and Thet "
       + "Mon now standing too further down the same side, ⚠️ BOTH COMPLETE IN FRAME, BOTH "
@@ -1187,8 +1203,9 @@ export const SCENES = [
       + "OTHER ALONG IT. ⚠️ U BA OO'S MOUTH IS OPEN AND HIS HEAD IS SLIGHTLY BOWED. ⚠️ THET "
       + "MON'S HANDS ARE DOWN AT HER SIDES AND HER MOUTH IS SHUT. ⚠️ BOTH FACES ARE LIT "
       + "IDENTICALLY FROM BELOW BY THE ROW OF FLAMES BETWEEN THEM. ⚠️ THE RICE PLATES AND "
-      + "LAMPS STAND ALONG THE TABLE BETWEEN THEM AND THE REST OF THE GROUP IS SEATED DOWN "
-      + "BOTH SIDES OF IT, DIM AND SOFT-FOCUSED. Black above both of them.",
+      + "LAMPS STAND ALONG THE TABLE BETWEEN THEM AND THIHA, NANDA AND YE AUNG ARE SEATED IN "
+      + "THEIR OWN PLACES DOWN BOTH SIDES OF IT, DIM AND SOFT-FOCUSED. Black above both of "
+      + "them.",
     u: ["ဦးဘဦးက သူ့ကို လှည့်ကြည့်တယ်။", "“တောင်းပန်ပါတယ် သမီးရယ်…”",
       "ပြီးတော့ ကျွန်တော်တို့ဘက်ကို လှည့်လာတယ်။"] },
 
@@ -1502,8 +1519,9 @@ export const SCENES = [
       + "SOMEBODY PAST THE EDGE OF FRAME. ⚠️ HIS MOUTH IS SHUT AND HIS FACE IS STILL. ⚠️ ONE "
       + "SHORT STICK OF BLACK CHARCOAL IS HELD LOOSELY IN THE FINGERS OF ONE HAND AT THE "
       + "BOTTOM OF FRAME. ⚠️ THE SCAR ABOVE HIS LEFT EYEBROW IS VISIBLE. The slate-grey shirt. "
-      + "Warm orange low on his face, and behind him the table runs on with the rest of the "
-      + "group still seated along it, dim and soft-focused.",
+      + "Warm orange low on his face, and behind him the one long table continues with its "
+      + "line of rice plates and lamps running away out of focus, and the room beyond it is "
+      + "black.",
     u: ["ကျွန်တော် သက်မွန်ကို ကြည့်လိုက်တယ်။", "သူ့မှာ ကလေးရှိတယ်။",
       "သူ့ကလေးက အိမ်မှာ စောင့်နေတယ်။"] },
 
@@ -1515,8 +1533,8 @@ export const SCENES = [
       + "THE TABLE PAST THE LENS. ⚠️ HER MOUTH IS OPEN ON A SENTENCE AND HER FACE HAS GONE "
       + "CALM. ⚠️ THE DRIED PALE STREAKS STILL RUN THROUGH THE THANAKA ON BOTH CHEEKS. ⚠️ THE "
       + "LOOSE KNOT OF HAIR AND THE DARK MAROON-RED BLOUSE. ⚠️ WARM ORANGE UP INTO HER FACE, "
-      + "AND BEHIND HER THE TABLE RUNS ON WITH THE REST OF THE GROUP STILL SEATED ALONG IT, "
-      + "DIM AND SOFT-FOCUSED.",
+      + "AND BEHIND HER THE ONE LONG TABLE CONTINUES WITH ITS LINE OF RICE PLATES AND LAMPS "
+      + "RUNNING AWAY OUT OF FOCUS, AND THE ROOM BEYOND IT IS BLACK.",
     u: ["အဲဒီအချိန် သက်မွန်က ရုတ်တရက် ပြောလိုက်တယ်။", "“ကျွန်မနာမည်ကိုပဲ ရေးကြပါ…”",
       "အားလုံး သူ့ကို လှည့်ကြည့်လိုက်ကြတယ်။"] },
 
@@ -2005,6 +2023,10 @@ SCENES.forEach((s) => {
   s.u = out;
 });
 
+const HALL = "ဆွမ်းစားဆောင်";
+/** Framings wide enough to hold the rest of the table. */
+const ROOM_K = new Set(["two", "across", "end", "wide", "group", "high", "floor"]);
+
 SCENES.forEach((s) => {
   s.cam = CAM3[s.k];
   if (!s.cam) throw new Error(`shot "${s.t}" has no camera for k="${s.k}"`);
@@ -2028,7 +2050,24 @@ SCENES.forEach((s) => {
    * old `plates: true` keys are left on those thirteen scenes and no longer do
    * anything.
    */
-  if (s.l === "ဆွမ်းစားဆောင်") cont += CONT_PLATES + CONT_ROOM;
+  if (s.l === HALL) cont += CONT_PLATES;
+  /**
+   * ⚠️ ONLY CLAIM A CROWD IN A FRAME THAT COULD HOLD ONE.
+   *
+   * CONT_ROOM went on all hundred and ten hall shots at first, head-and-
+   * shoulders crops included. On a close-up there is nowhere for eight more
+   * people to be, so Flow put them where it could — another table behind the
+   * subject, with invented faces at it, because a shot that attaches one
+   * character plate has given it exactly one face to work from.
+   *
+   * So the clause rides on the shot's own framing. A two shot, an end shot, a
+   * wide or a group shot shows the length of the table and can hold the rest
+   * of the group; those also carry the plates of the people named in them. A
+   * close, a pair of hands or the shut doors shows the table and its rice and
+   * lets the room beyond go black, which is what this film looked like before
+   * any of this and what it should look like still.
+   */
+  if (s.l === HALL && ROOM_K.has(s.k)) cont += CONT_ROOM;
   if (s.seat) cont += CONT_SEAT;
   if (s.puppet) cont += CONT_PUPPET;
   if (s.loss) cont += CONT_LOSS;

@@ -173,6 +173,96 @@ export const CAST = [
       + "CLOSED MOUTH AND TWO SHALLOW CARVED EYES THAT ARE PAINTED OVER IN THE SAME BLACK — no "
       + "white, no glint, no expression. ⚠️ IT IS CLEARLY A CARVED WOODEN OBJECT HANGING ON "
       + "STRINGS AND NOT A LIVING THING. Old, worn at the edges, dusty." },
+
+  /**
+   * ⚠️ ADDED FOR EPISODE 4. THE PROCESSION IS A CROWD AND IT GETS ONE PLATE.
+   *
+   * Thirty-odd of them walk the length of the village behind a horse, and what
+   * makes them frightening is that they are IDENTICAL and ORDINARY — white
+   * festival clothes, heads down, hands empty. One plate is what keeps thirty
+   * figures the same thirty figures across ninety shots.
+   *
+   * ⚠️ THE PLATE STANDS ON THE GROUND ON BOTH FEET. What is wrong with them is
+   * revealed forty shots in — the mist across the road is at their knees and
+   * they are inside it — and that is stated per shot, by CONT_HIDDEN, never
+   * here. Build the wrongness into the plate and shot 12 gives it away.
+   */
+  { name: "ပွဲလှည့်သူ", en: "The procession walkers",
+    pose: "One walker standing still and square to the camera, shown whole from head to foot",
+    prompt:
+      "⚠️ ONE FIGURE WALKING IN A MYANMAR VILLAGE FESTIVAL PROCESSION, SHOWN WHOLE FROM HEAD TO "
+      + "FOOT, STANDING STILL AND SQUARE TO THE CAMERA. ⚠️ TRADITIONAL OFF-WHITE COTTON FESTIVAL "
+      + "CLOTHES — A COLLARLESS LONG-SLEEVED JACKET OVER A PLAIN WHITE PASOE, the cloth coarse, "
+      + "clean, pressed and a little creased at the folds. ⚠️ A NARROW WHITE CLOTH HEADBAND IS "
+      + "WOUND TWICE ROUND THE HEAD. ⚠️ A SQUARE OF PLAIN WHITE COTTON HANGS DOWN FROM UNDER THAT "
+      + "HEADBAND ACROSS THE WHOLE FACE FROM HAIRLINE TO CHIN, hanging flat and smooth and even, "
+      + "its lower edge loose and its weave visible. ⚠️ THE HEAD IS BOWED SO THE CHIN IS CLOSE TO "
+      + "THE CHEST. ⚠️ THE ARMS HANG STRAIGHT DOWN AT THE SIDES AND THE HANDS ARE BARE, OPEN AND "
+      + "EMPTY. ⚠️ THE FIGURE IS SOLID AND OPAQUE AND STANDS SQUARELY ON BARE PACKED EARTH ON BOTH "
+      + "BARE FEET, PHOTOGRAPHED EXACTLY AS ANY LIVING PERSON WOULD BE. Flat even lantern light." },
+
+  /**
+   * ⚠️ THE NOVICE IS A CHILD AND HE IS SHOWN AS A CHILD AT A FESTIVAL.
+   *
+   * He rides at the head of the procession in full shinpyu dress and he speaks
+   * twice. The gold umbrella carried over him takes the upper part of his face
+   * in every frame, which is in the script and is also the only safe way to
+   * hold a child's face steady across an episode. His mouth stays clear,
+   * because he talks.
+   */
+  { name: "ရှင်လောင်း", en: "The novice on the horse",
+    pose: "The boy seated upright on the standing horse, both shown from the side at chest height",
+    prompt:
+      "⚠️ A MYANMAR BOY OF ABOUT EIGHT DRESSED AS A SHINPYU NOVICE-TO-BE, SEATED UPRIGHT AND STILL "
+      + "ON A SMALL DECORATED HORSE THAT IS STANDING STILL, both held from the side at chest "
+      + "height. ⚠️ HE WEARS A RED AND GOLD EMBROIDERED COURT COSTUME WITH GOLD BANDS AT THE "
+      + "WRISTS AND A STIFF POINTED GOLD HEADDRESS, and thanaka is painted in two round patches on "
+      + "his cheeks. ⚠️ THE HORSE IS A SMALL STOCKY BURMESE PONY IN A RED AND GOLD CAPARISON WITH "
+      + "TASSELS ALONG ITS NECK AND SMALL BRASS BELLS ON THE BRIDLE. ⚠️ A LARGE GOLD CEREMONIAL "
+      + "UMBRELLA IS HELD OVER HIM FROM BEHIND AND ITS HANGING GOLD FRINGE CROSSES THE UPPER HALF "
+      + "OF HIS FACE AND LEAVES HIS MOUTH AND CHIN CLEAR. ⚠️ BOTH HIS HANDS REST ON THE FRONT OF "
+      + "THE SADDLE. ⚠️ HE IS SOLID AND OPAQUE AND LIT THE SAME AS EVERYTHING ROUND HIM. Warm "
+      + "uneven lantern light." },
+
+  /**
+   * ⚠️ MAY KHA IS ALIVE IN EVERY FRAME SHE IS IN, AND THAT IS NOT A SOFTENING.
+   *
+   * She died eight years before episode 1. Everything the audience sees of her
+   * in episode 4 is 2008: a face in an old photograph and a memory Thiha has
+   * been carrying without knowing it. In both she is a six-year-old at a
+   * village festival with thanaka on and a red thread on her wrist. ⚠️ GIVE HER
+   * A DEAD CHILD'S PLATE AND THE EPISODE'S LAST TEN SHOTS HAVE NOTHING LEFT —
+   * the whole weight of them is that she looks completely ordinary.
+   *
+   * ⚠️ THE RED THREAD IS IN THE PLATE ON PURPOSE. It is the one thing Thiha
+   * recognises before he recognises her, so it has to survive every frame, and
+   * a detail that small does not survive being remembered per shot.
+   */
+  { name: "မေခ", en: "May Kha — Thiha's sister, six",
+    prompt:
+      "A Burmese girl of about six, small and slight, ⚠️ IN A PLAIN ROSE-PINK SHORT-SLEEVED COTTON "
+      + "TOP AND A SMALL PRINTED HTAMEIN, barefoot. ⚠️ HER HAIR IS BLACK AND CUT IN A SHORT "
+      + "STRAIGHT FRINGE ACROSS THE FOREHEAD AND GATHERED BEHIND INTO TWO SMALL BUNCHES. ⚠️ "
+      + "THANAKA IS PAINTED IN TWO ROUND PATCHES ON HER CHEEKS. ⚠️ A SINGLE THIN RED COTTON THREAD "
+      + "IS TIED ROUND HER LEFT WRIST, frayed at the knot. ⚠️ A ROUND, OPEN, COMPLETELY ORDINARY "
+      + "CHILD'S FACE with clear eyes, warm skin and good colour. ⚠️ SHE IS CLEARLY ONE PERSON AND "
+      + "ALWAYS THE SAME PERSON." },
+
+  /**
+   * ⚠️ THE BOY IN THE PHOTOGRAPH IS THE NARRATOR AND THE PICTURE HAS TO CARRY IT.
+   *
+   * The reveal is a face, and the narration says it out loud — but a snapshot
+   * corner is the worst place in the series to let a face drift, so he gets his
+   * own plate and it is written against သီဟ's, feature for feature.
+   */
+  { name: "သီဟငယ်", en: "Thiha at ten",
+    prompt:
+      "A Burmese boy of about ten, lean and standing very upright, ⚠️ IN A PLAIN PALE BLUE "
+      + "SHORT-SLEEVED SHIRT AND DARK SHORTS, rubber slippers. ⚠️ HIS HAIR IS CUT SHORT AND NEAT "
+      + "AND COMBED. ⚠️ A NARROW FACE WITH A STRAIGHT NOSE AND A STEADY, SERIOUS, LEVEL LOOK — ⚠️ "
+      + "THE SAME NARROW FACE, THE SAME SHORT NEAT HAIR AND THE SAME STEADY LOOK HE WILL HAVE AS A "
+      + "LEAN BURMESE MAN OF TWENTY-EIGHT. ⚠️ A COMPLETELY ORDINARY CHILD'S FACE, warm skin, clear "
+      + "eyes, good colour. ⚠️ HE IS CLEARLY ONE PERSON AND ALWAYS THE SAME PERSON." },
 ];
 
 /* ── PROPS — one per game, plus the thing that started it ───────────────── */
@@ -280,6 +370,48 @@ export const PROPS = [
       + "BLACKENED WITH SOOT — ⚠️ THE WRITING STAYS SOFT, WORN AND PARTLY RUBBED AWAY, READING AS "
       + "MARKS RATHER THAN AS LEGIBLE WORDS. ⚠️ THE LEAVES ARE DRY, HONEY-BROWN AND SPLIT AT THE "
       + "EDGES, the gilt on the covers almost gone. Flat even light." },
+
+  /**
+   * ⚠️ ADDED FOR EPISODE 4. THE PHOTOGRAPH IS THE SEASON TURNING OVER.
+   *
+   * It is handled, pointed at and read across twenty shots and it has to be
+   * the same print every time. ⚠️ WHAT IS IN IT IS NOT IN THE PLATE: the old
+   * man at the centre, the black puppet in his hands and the two children in
+   * the bottom corner arrive one at a time across those twenty shots, in that
+   * order, and each is stated by the shot that earns it. A plate that holds
+   * all three hands the audience the end of the episode the first time Thiha
+   * takes it out.
+   */
+  { name: "ဓာတ်ပုံဟောင်း", en: "The old photograph",
+    prompt:
+      "⚠️ ONE OLD COLOUR PHOTOGRAPHIC PRINT ABOUT THE SIZE OF A HAND, LYING FLAT AND PHOTOGRAPHED "
+      + "STRAIGHT DOWN, filling the frame. ⚠️ THE PAPER IS CURLED UP AT TWO CORNERS, SOFT AND "
+      + "FURRED ALONG ONE OLD FOLD AND RUBBED PALE ALL ROUND THE EDGES, and a narrow white border "
+      + "runs round the picture. ⚠️ THE COLOURS HAVE GONE WARM, YELLOW-ORANGE AND LOW IN CONTRAST "
+      + "WITH AGE and the surface carries fine scratches and a dull sheen. ⚠️ THE PICTURE ON IT IS "
+      + "A MYANMAR VILLAGE SHINPYU PROCESSION IN FLAT OVERCAST DAYLIGHT: tall gold ceremonial "
+      + "umbrellas standing along a dirt village street, villagers in the ordinary everyday "
+      + "Burmese clothes of the time standing about watching, timber houses and a fence behind "
+      + "them. ⚠️ THE FACES IN IT ARE SMALL, SOFT AND GRAINY the way faces are in an old snapshot. "
+      + "Flat even light on the print." },
+
+  /**
+   * ⚠️ IT NEVER SPELLS, AND THIS ONE IS THE WORST OFFENDER IN THE SERIES.
+   *
+   * A date and a village name decide the second truth, and the audience will
+   * freeze-frame the insert. The typing stays marks; the narration reads it.
+   */
+  { name: "အစီရင်ခံစာ", en: "The old report page",
+    prompt:
+      "⚠️ ONE SINGLE SHEET OF OLD OFFICIAL TYPED PAPER, FOOLSCAP SIZED, LYING FLAT AND "
+      + "PHOTOGRAPHED STRAIGHT DOWN, filling the frame. ⚠️ THE PAPER HAS GONE DRY TAN-BROWN WITH "
+      + "AGE, speckled all over with small rust-coloured foxing spots, soft and furred along one "
+      + "horizontal fold across the middle and frayed along the left edge. ⚠️ ONE SHORT LINE OF "
+      + "TYPED BURMESE SITS ALONE AT THE TOP RIGHT, A SECOND SHORT LINE SITS BELOW IT ON THE LEFT, "
+      + "AND A BLOCK OF CLOSE TYPED BURMESE LINES FILLS THE LOWER TWO THIRDS. ⚠️ ALL OF THE TYPING "
+      + "STAYS SOFT, FADED AND SLIGHTLY OUT OF FOCUS AND READS AS ROWS OF SMALL DARK MARKS RATHER "
+      + "THAN AS LEGIBLE WORDS. ⚠️ A FADED PURPLE INK STAMP SITS ACROSS ONE BOTTOM CORNER, blurred "
+      + "and soft. Flat even light, a soft shadow along the fold." },
 ];
 
 /* ── LOCATIONS — fixed architecture for all six episodes ────────────────── */
@@ -387,6 +519,64 @@ export const LOCS = [
       + "ROOF. ⚠️ A SINGLE HEAVY TIMBER BAR LIES ACROSS BOTH LEAVES IN IRON BRACKETS, SHUT. ⚠️ THE "
       + "WOOD IS GREY, SPLIT AND VERY OLD and the iron is orange with rust. ⚠️ THE GROUND IN FRONT "
       + "OF IT IS BARE PACKED EARTH. ⚠️ THERE IS NOBODY IN THE PICTURE." },
+
+  /**
+   * ⚠️ ADDED FOR EPISODE 4. NINETY SHOTS HAPPEN WALKING DOWN THIS ROAD.
+   *
+   * ⚠️ THE TWO WHITE LINES ARE NOT IN THE PLATE. They are not there when the
+   * episode opens — they appear under the puppet's last rule and the whole
+   * fourth game is about staying between them. CONT_LINES puts them in from
+   * that shot on.
+   */
+  { name: "ရွာလယ်လမ်းမ", en: "The village main road",
+    prompt:
+      "⚠️ THE WIDE EARTH ROAD RUNNING THROUGH THE MIDDLE OF AN OLD MYANMAR VILLAGE AT NIGHT, SEEN "
+      + "ALONG ITS LENGTH FROM THE MIDDLE OF IT. ⚠️ TIMBER AND BAMBOO HOUSES STAND CLOSE ALONG "
+      + "BOTH SIDES, raised on short posts with plank steps down to the road and low split-bamboo "
+      + "fences in front of them. ⚠️ STRINGS OF COLOURED PAPER LANTERNS ARE HUNG BETWEEN BAMBOO "
+      + "POLES OVERHEAD ALL THE WAY DOWN THE ROAD AND ARE LIT. ⚠️ THE ROAD SURFACE IS PACKED PALE "
+      + "EARTH, SWEPT, WITH TWO WORN CART RUTS DOWN THE MIDDLE OF IT. ⚠️ THE ROAD RUNS AWAY INTO "
+      + "BLACK AT THE FAR END. ⚠️ THERE IS NOBODY IN THE PICTURE." },
+
+  { name: "ညောင်ပင်ကြီး", en: "The great banyan at the village head",
+    prompt:
+      "⚠️ A HUGE OLD BANYAN TREE STANDING AT THE HEAD OF AN OLD MYANMAR VILLAGE AT NIGHT, seen "
+      + "from the earth road in front of it. ⚠️ A MASSIVE FLUTED TRUNK OF FUSED STEMS CARRIES WIDE "
+      + "SPREADING BRANCHES, AND DOZENS OF AERIAL ROOTS HANG DOWN FROM THEM, some reaching the "
+      + "ground and thickened into props. ⚠️ A LOW WHITEWASHED BRICK PLATFORM RUNS ROUND THE FOOT "
+      + "OF THE TRUNK, with a small weathered timber spirit house on a single post standing beside "
+      + "it. ⚠️ THE GROUND UNDER THE CANOPY IS BARE SWEPT EARTH SCATTERED WITH DRY LEAVES. ⚠️ THE "
+      + "SPACE BETWEEN THE HANGING ROOTS AND UNDER THE BRANCHES IS DEEP BLACK. ⚠️ THERE IS NOBODY "
+      + "IN THE PICTURE." },
+
+  { name: "ရေတွင်းဟောင်း", en: "The old well",
+    prompt:
+      "⚠️ AN OLD OPEN BRICK WELL STANDING ALONE IN THE MIDDLE OF AN OLD MYANMAR VILLAGE AT NIGHT, "
+      + "seen from one side at chest height. ⚠️ A ROUND WELL-HEAD ABOUT WAIST HIGH BUILT OF SMALL "
+      + "WORN RED BRICKS, ITS CEMENT RENDER RUBBED AWAY IN PATCHES TO THE BRICK UNDERNEATH and the "
+      + "coping stones uneven and green with old moss. ⚠️ TWO SHORT TIMBER POSTS AND A CROSSBAR "
+      + "STAND OVER IT WITH A ROPE AND A DENTED ALUMINIUM BUCKET HANGING FROM THE BAR. ⚠️ THE "
+      + "GROUND ALL ROUND IT IS BARE PACKED EARTH WORN DARK AND SMOOTH. ⚠️ THE WATER FAR DOWN "
+      + "INSIDE IS A SMALL FLAT DISC OF BLACK. ⚠️ THERE IS NOBODY IN THE PICTURE." },
+
+  /**
+   * ⚠️ THE SAME MONASTERY, FROM A FEW STEPS FURTHER BACK.
+   *
+   * The third truth is told under a tree on the monastery's own ground, so the
+   * building has to be in frame and has to be the building from episodes 2 and
+   * 3. Its description here is copied from ဘုန်းကြီးကျောင်းဟောင်း on purpose.
+   */
+  { name: "ကုက္ကိုပင်", en: "The rain tree before the monastery",
+    prompt:
+      "⚠️ A LARGE OLD RAIN TREE STANDING ON BARE EARTH IN FRONT OF AN OLD WOODEN MYANMAR MONASTERY "
+      + "AT NIGHT, seen from the open ground. ⚠️ A BROAD DARK TRUNK CARRIES BRANCHES THAT SPREAD "
+      + "WIDE AND FLAT OVERHEAD, with fine double-rowed leaves black against the sky and a few long "
+      + "seed pods hanging. ⚠️ BEHIND IT AND A LITTLE TO ONE SIDE STANDS THE MONASTERY: a long teak "
+      + "hall raised on heavy round posts with a broad verandah and a carved balustrade along the "
+      + "front, three tiered shingle roofs rising behind one another, and tall timber doors bound "
+      + "with black iron straps at the head of a flight of worn timber steps. ⚠️ THE GROUND UNDER "
+      + "THE TREE IS BARE PACKED EARTH. ⚠️ THE BUILDING IS UNLIT AND THE SKY BEHIND IT IS BLACK. "
+      + "⚠️ THERE IS NOBODY IN THE PICTURE." },
 ];
 
 /* ── SHARED GRAMMAR FOR THE EPISODE BOARDS ──────────────────────────────── */
@@ -441,6 +631,19 @@ export const TIME = {
  * ⚠️ THE FIX IS TO NAME WHAT IS EMPTY, NOT TO SOFTEN IT. The lanes, houses
  * and yards have nobody in them; whoever a shot puts in a room is in that room.
  */
+/**
+ * ⚠️ "NO MIST" WAS IN THIS CLAUSE FOR THREE EPISODES AND EPISODE 4 TOOK IT OUT.
+ *
+ * It was written against the generator's habit of fogging a night exterior for
+ * mood, which is a real habit and worth refusing. But episode 4 walks a
+ * procession down the village road whose feet are inside a low band of ground
+ * mist, and that band is the shot — it is how the audience works out what is
+ * carrying the umbrellas, forty shots before anybody says it.
+ *
+ * ⚠️ SO THE BAN IS NARROWED, NOT DROPPED. Atmosphere the shot did not ask for
+ * is still refused; haze a shot names is now the shot's to place. Episodes 1
+ * to 3 ask for none, so nothing in them changes.
+ */
 export const CONT =
   "Continuity: an old Myanmar village with no electricity, one night in 2026. Teak posts, "
   + "split-bamboo fencing, corrugated and thatch roofs, packed earth, clay and enamel. ⚠️ THE "
@@ -448,7 +651,8 @@ export const CONT =
   + "must never be dressed like the village, and that contrast is deliberate. ⚠️ THE LANES, "
   + "HOUSES AND YARDS OF THE VILLAGE OUTSIDE ARE LIT AND LAID OUT AND THE VILLAGE'S OWN PEOPLE "
   + "ARE LONG GONE FROM THEM. ⚠️ "
-  + "NOTHING IS DECORATED FOR EFFECT — no mist, no candles in rings, no symbols drawn anywhere.";
+  + "NOTHING IS ADDED FOR ATMOSPHERE — no candles set out in rings, no symbols drawn anywhere, "
+  + "and no haze or smoke in the air unless this shot asks for it by name.";
 
 /**
  * ⚠️ ATTACH THIS TO EVERY SHOT THE PUPPET IS IN.
