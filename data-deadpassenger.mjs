@@ -201,8 +201,23 @@ const CAM = {
     + "frame and the dark cab around it.",
   phone: "THE PHONE IN ITS CRADLE. Camera at chest height close on the phone clipped to the "
     + "dashboard vent, the lit screen square to the lens and the dash around it soft.",
-  ear: "THE PHONE AT THE EAR. Camera at eye height close in on the side of a head, the phone "
-    + "held flat against the ear and the hand holding it both in frame.",
+  /**
+   * ⚠️ THE PHONE HAS TO HIDE THE FINGERS.
+   *
+   * The old wording — "the phone held flat against the ear and the hand
+   * holding it both in frame" — put a hand and a small held object at a tight
+   * crop and asked for both of them. Four shots were made across this key and
+   * CLOSE ON THE HANDS and all four were thrown away; no other camera key on
+   * this board has lost a single frame. A hand wrapped round the FAR edge of
+   * the phone leaves the back of the hand, the thumb and a straight wrist —
+   * three shapes instead of six — and that is the whole repair.
+   */
+  ear: "THE PHONE AT THE EAR. Camera at eye height from the passenger side, a head-and-shoulders "
+    + "crop — the side of his head, his near shoulder and the phone fill the frame and the frame "
+    + "ends there. The phone is held flat and still against his ear, a plain dark rectangle about "
+    + "as long as his ear to the corner of his jaw; his fingers are wrapped round the far edge of "
+    + "it and hidden behind it, so only the back of his hand and his thumb are in view, the wrist "
+    + "straight and the elbow down out of frame.",
   road: "THROUGH THE WINDSCREEN. Camera at head height behind the wheel looking forward through "
     + "the wet glass at the road ahead.",
   rear: "INSIDE THE BACK. Camera at floor height inside the rear compartment, level along the "
@@ -224,10 +239,26 @@ const CAM = {
     + "them.",
   ward: "THE HOSPITAL BED. Camera at chest height at the foot of the bed, square to it, the "
     + "whole bed and whoever is in it in frame.",
-  face: "CLOSE ON A FACE. Camera at eye height, head and shoulders, square to the face, the wall "
-    + "or the window behind it thrown soft.",
-  hand: "CLOSE ON THE HANDS. Camera at chest height, tight on a pair of hands and whatever they "
-    + "are holding or resting on, the surface beneath them in frame.",
+  face: "CLOSE ON A FACE. Camera at eye height, a head-and-shoulders crop — the face and the "
+    + "tops of the shoulders fill the frame and the frame ends there. The head is turned a few "
+    + "degrees off the lens rather than square to it, and the wall or the window behind it is "
+    + "thrown soft.",
+  /** ⚠️ ONE HAND, RESTING ON A NAMED SURFACE — see the note on CAM.ear. */
+  hand: "CLOSE ON THE HANDS. Camera at chest height, a tight crop on one hand and the surface it "
+    + "rests on — the hand, the cloth or the wood under it and whatever lies beside it fill the "
+    + "frame and the frame ends there. One hand only, lying still and open on that surface with "
+    + "the fingers together and relaxed, holding nothing.",
+  /**
+   * ⚠️ A PHONE IN A HAND IS NOT A PHONE IN THE CRADLE. Four shots were headed
+   * THE PHONE IN ITS CRADLE — "clipped to the dashboard vent" — while their own
+   * text said the phone was held in one hand in daylight in a hospital room.
+   * The camera block and the shot were describing two different pictures.
+   */
+  held: "A PHONE HELD UP. Camera at chest height, a tight crop on a lit phone held up in one "
+    + "hand — the phone, the hand and the cuff fill the frame and the frame ends there. The "
+    + "phone is about as long as the hand from wrist to fingertip, held square and steady, the "
+    + "fingers wrapped round its far edge and hidden behind it so that only the back of the hand "
+    + "and the thumb are in view.",
   desk: "ACROSS THE COUNTER. Camera at chest height on the public side of a police station "
     + "counter, square across it to whoever is standing behind it.",
 };
@@ -314,6 +345,38 @@ const CONT_SCREEN =
   + "photograph, no words and no lettering of any kind anywhere on the glass.";
 
 /**
+ * ⚠️ THE EAR SHOTS SHOW THE BACK OF THE PHONE, SO CONT_SCREEN IS WRONG FOR THEM.
+ *
+ * Twelve shots hold the phone against a face and not one of them carried a
+ * rule about the glass — CONT_SCREEN was attached by hand and the `ear` key
+ * was missed every time. So a lit screen was being pressed to a cheek with
+ * nothing saying what was on it, while the phone's own reference plate
+ * insisted it showed a row of numerals. At that angle it cannot: what faces
+ * the camera is the back of the case.
+ */
+const CONT_EAR =
+  " ⚠️ THE PHONE SCREEN IS TURNED AGAINST HIS EAR AND NONE OF IT FACES THE CAMERA — what is in "
+  + "view is the plain dark back of the case and a thin line of light along its edge, and there "
+  + "is no numeral, no lettering and no picture anywhere on it. ⚠️ ONE HAND HOLDS THE PHONE AND "
+  + "THE FINGERS ARE BEHIND IT: the back of that hand, the thumb and the straight wrist are the "
+  + "whole of what the hand shows.";
+
+/**
+ * ⚠️ A FACE UNDERLIT AND DRAINED IS THE ဖုတ်ကောင် FAILURE.
+ *
+ * Five of the twelve thrown-away shots were a face square to the lens with
+ * TIME.dash lighting it from below, and one of them stacked "eyes wide",
+ * "mouth open mid-word" and "the colour has gone out of his face" on top of
+ * that. The face shots that survived were lit DOWN or ACROSS, never under the
+ * chin. Keep the real skin and let the light be low rather than bleach it.
+ */
+const CONT_FACE =
+  " ⚠️ THE SKIN IN THIS FRAME IS ORDINARY BURMESE BROWN AND IT IS THE SAME TONE EVERYWHERE IT "
+  + "SHOWS — face, neck, ears and hands all one colour, tired rather than drained, lit low and "
+  + "from one side rather than from under the chin. ⚠️ THE FACE IS AT REST IN ONE STILL INSTANT "
+  + "and is not caught halfway between two expressions.";
+
+/**
  * ⚠️ RULE 6. Shot 118 and nowhere else in the film.
  */
 const CONT_WHITE =
@@ -324,6 +387,27 @@ const CONT_WHITE =
   + "cotton blouse and a dark longyi and her grey hair is pinned up. ⚠️ SHE IS SOLID, OPAQUE AND "
   + "ORDINARY — an ordinary seated woman lit by the same thin grey light as the steel around "
   + "her. ⚠️ SHE IS NOT TRANSPARENT, NOT GLOWING, NOT BLURRED AND NOT TORN.";
+
+/**
+ * ⚠️ THE REFERENCE CHIP GETS DROPPED, SO THE SHOT HAS TO CARRY THE WARDROBE.
+ *
+ * Ninety-three of the ninety-seven shots that attach a cast plate never named
+ * what the person was wearing, and shot 3 is what that costs: the driver is in
+ * a pale khaki shirt there and in his pale blue one in shots 8, 27 and 32. The
+ * plate is the only thing holding the wardrobe, and when Flow drops the chip
+ * there is nothing left to fall back on. This rides on the shot's OWN cast
+ * list, so it can only ever name somebody the shot already has in it.
+ */
+const WEAR = {
+  "အောင်ခန့်": "Aung Khant is in his plain pale blue open-necked short-sleeved shirt and his dark "
+    + "green checked longyi, with the cheap steel watch on his left wrist",
+  "ကိုဝင်းနိုင်": "Ko Win Naing is in his loose dark red and black checked short-sleeved shirt and "
+    + "his brown longyi, with rubber slippers",
+  "မေသက်": "May Thet is in her pale yellow short-sleeved cotton blouse and her dark blue patterned "
+    + "longyi, with a thin gold chain",
+  "ရဲအရာရှိ": "the officer is in his plain dark blue-grey uniform shirt with buttoned breast "
+    + "pockets and plain cloth shoulder straps",
+};
 
 const STYLE =
   " Lower Myanmar, the old Yangon–Bago road. Photorealism, 16:9, 35mm grain, level camera, "
@@ -385,9 +469,10 @@ export const SCENES = [
     k: "ear", tm: "dash", call: true, w: ["အောင်ခန့်", "ဖုန်း"],
     g: "အသံက — ကျွန်မ မေသက်ပါ။",
     p:
-      "Tight on the side of Aung Khant's head, the phone held flat against his ear with his "
-      + "right hand, his left hand on the wheel at the bottom of frame. The lit edge of the screen "
-      + "glows against his cheek. His eyes are open and fixed forward on the road.",
+      "The side of Aung Khant's head with the phone held flat and still against his ear. The back of "
+      + "his hand and his thumb lie along the dark back of the case and his fingers are behind it, the "
+      + "wrist straight. The lit edge of the case glows against his cheek and his eyes are open and fixed "
+      + "forward on the road. The frame ends at his near shoulder.",
     u: [
       "သူက အသံတုန်တုန်နဲ့ ပြန်ဖြေတယ်။",
       "“ကျွန်မ မေသက်ပါ။ အစ်ကို့ကားနောက်ခန်းထဲမှာ ပါလာတဲ့သူပါ…”",
@@ -397,10 +482,10 @@ export const SCENES = [
     screen: true, w: ["အောင်ခန့်", "ဖုန်း"],
     g: "သယ်လာတဲ့အလောင်းရဲ့နာမည်ပဲ။",
     p:
-      "Close on the hand lowering the phone away from the ear, the handset held loosely at "
-      + "collar height with the lit screen turned half towards the camera. The forearm and the "
-      + "shoulder of a pale blue shirt are in frame and the dark roof lining is behind. The "
-      + "fingers are open rather than gripping.",
+      "Close on one hand lying open and still on the worn grey seat cloth beside his thigh, palm down, "
+      + "the fingers together and the wrist straight, the cheap steel watch at the edge of frame. The "
+      + "phone lies face up on the cloth just beyond his fingertips, its lit screen small and square to "
+      + "the camera. The seat cloth fills the rest of the frame.",
     u: [
       "ကျွန်တော် တစ်ကိုယ်လုံး ကြက်သီးထသွားတယ်။",
       "မေသက်ဆိုတာ ကျွန်တော် သယ်လာတဲ့ အလောင်းရဲ့နာမည်ပါ။",
@@ -425,10 +510,10 @@ export const SCENES = [
     tm: "dash", call: true, man: true, w: ["ကိုဝင်းနိုင်"],
     g: "ဘေးကလူကို မယုံနဲ့တဲ့။",
     p:
-      "Ko Win Naing in the front passenger seat, seen from the driver's side, his body square in "
-      + "the seat and his face turned away to the side window. The wet black glass beside him "
-      + "shows only the rain on it. His hands rest open on his thighs and the seatbelt lies across "
-      + "his chest.",
+      "Ko Win Naing settled in the front passenger seat, seen from the driver's side, his body square "
+      + "in the seat and his face turned three-quarters away towards the side window so that his cheek "
+      + "and the line of his jaw are still in view. The wet black glass beside him carries beads of rain. "
+      + "His hands rest open on his thighs and the seatbelt lies across his chest.",
     u: [
       "ကျွန်တော် ဘေးကလူကို လှည့်ကြည့်လိုက်တယ်။",
       "သူကတော့ ပြတင်းပေါက်အပြင်ဘက်ကို ကြည့်နေတယ်။",
@@ -452,9 +537,10 @@ export const SCENES = [
     w: ["အောင်ခန့်", "ဖုန်း"],
     g: "ကိုဖြိုးက ဖုန်းဆက်လာတယ်။",
     p:
-      "Aung Khant in the driver's seat with the phone at his ear, seen close from the passenger "
-      + "side, the van stationary and the windscreen beyond him showing a dark parked street. His "
-      + "free hand rests on the bottom of the wheel. His face is relaxed and unsurprised.",
+      "The side of Aung Khant's head with the phone flat against his ear, the van stationary and the "
+      + "dark parked street soft beyond the glass behind him. The back of his hand and his thumb are "
+      + "against the case and his fingers are behind it. His face is relaxed and unsurprised and the "
+      + "frame ends at his near shoulder.",
     u: [
       "အဲဒီညက ကျွန်တော့်သူငယ်ချင်း ကိုဖြိုးက ဖုန်းဆက်လာတယ်။",
       "“အောင်ခန့်… မင်း ဒီည အားလား?”",
@@ -650,9 +736,10 @@ export const SCENES = [
     tm: "dash", call: true, screen: true, w: ["ဖုန်း"],
     g: "ကား Speaker ကနေ ဖုန်းကိုင်လိုက်တယ်။",
     p:
-      "Close on the phone in the dashboard cradle with its screen lit, the dark plastic of the "
-      + "vent and the dash around it. The glow spreads a few inches onto the dashboard cloth. "
-      + "Beyond, the black windscreen and the faint grey of the road beyond the glass.",
+      "The phone small in its cradle on the dashboard vent, seen at a shallow angle from the driver's "
+      + "side so that the dark dash runs away past it towards the windscreen pillar. Its lit screen is "
+      + "turned a little off the lens and the glow lies along the dashboard cloth beside it. The cradle "
+      + "holds it by itself and the dashboard cloth runs plain out to the edge of frame.",
     u: [
       "ည ၁၁ နာရီလောက်မှာ ဖုန်းမြည်လာတယ်။",
       "ကျွန်တော် Bluetooth နဲ့ ချိတ်ထားလို့ ကား Speaker ကနေ ဖုန်းကိုင်လိုက်တယ်။",
@@ -662,18 +749,19 @@ export const SCENES = [
     w: ["အောင်ခန့်"],
     g: "မိန်းမတစ်ယောက်ရဲ့အသံ။",
     p:
-      "Aung Khant behind the wheel, both hands on it, his eyes forward on the road and his face "
-      + "lit from below. The cab around him is dark and plain — seat cloth, door card, the black "
-      + "side window. His mouth is slightly open as if he has just stopped speaking.",
+      "Aung Khant behind the wheel, both hands on it, his eyes forward on the road and his face lit low "
+      + "from one side. The cab around him is dark and plain — seat cloth, door card, the black side "
+      + "window. His lips are parted a little and still.",
     u: ["“ဟယ်လို…”", "မိန်းမတစ်ယောက်ရဲ့အသံ။", "“အစ်ကို… ကျွန်မကို ဘယ်ခေါ်သွားနေတာလဲ?”"] },
 
   { t: "I am May Thet", c: [[1, "bigstinger"]], l: "ကားရှေ့ခန်း", k: "face", tm: "dash",
     call: true, w: ["အောင်ခန့်"],
     g: "သူ ကြောင်သွားတယ်။",
     p:
-      "Head and shoulders on Aung Khant, square to the lens, the green-white dash light under "
-      + "his jaw and his eyes wide and fixed straight ahead. His hands are out of frame below. The "
-      + "dark roof lining and the black rear of the cab behind him are plain and empty.",
+      "Head and shoulders on Aung Khant, his head turned a few degrees off the lens, the dash light low "
+      + "and from one side along his cheek rather than under his chin. His eyes are open and fixed "
+      + "straight ahead on the road and his mouth is closed. Behind him the dark roof lining and the grey "
+      + "cloth of the seat back, and the frame ends at his shoulders.",
     u: ["ကျွန်တော် ကြောင်သွားတယ်။", "“ဘယ်သူလဲဗျ?”", "“ကျွန်မ မေသက်ပါ…”"] },
 
   { t: "He could hear it too", l: "ကားရှေ့ခန်း", k: "both", tm: "dash", call: true, man: true,
@@ -694,9 +782,9 @@ export const SCENES = [
     w: ["ကိုဝင်းနိုင်"],
     g: "ကျွန်မအစ်ကို ဘယ်မှာလဲတဲ့။",
     p:
-      "Ko Win Naing in the passenger seat seen from the driver's side, now facing the camera "
-      + "square with his back off the seat and both hands flat on his thighs. The dash light "
-      + "catches the whole of his face. The black window is behind his shoulder.",
+      "Ko Win Naing in the passenger seat seen from the driver's side, settled back against the seat "
+      + "and turned towards the camera, both hands flat and still on his thighs. The dash light catches "
+      + "one side of his face. The black side window and the grey door card are behind his shoulder.",
     u: [
       "မိန်းကလေးက ဆက်ပြောတယ်။",
       "“အစ်ကို… ကျွန်မအစ်ကို ဘယ်မှာလဲ?”",
@@ -707,9 +795,10 @@ export const SCENES = [
     man: true, w: ["ကိုဝင်းနိုင်"],
     g: "ဖုန်းချလိုက်လို့ အော်လိုက်တယ်။",
     p:
-      "Tight head and shoulders on Ko Win Naing, square to the lens, his mouth open mid-word and "
-      + "his eyes wide on the dashboard. The colour has gone out of his face and the instrument "
-      + "light shows it. The background is the dark upper cab, flat and empty.",
+      "Head and shoulders on Ko Win Naing, his head turned a few degrees off the lens and tipped down "
+      + "towards the dashboard, his lips parted a little and still and his eyes steady on the cradle. The "
+      + "instrument light is low along one side of his face. Behind him the dark roof lining and the grey "
+      + "cloth of the seat back.",
     u: [
       "သူ့မျက်နှာက ဖြူဖပ်ဖြူရော် ဖြစ်သွားတယ်။",
       "“ဖုန်းချလိုက်!”",
@@ -720,19 +809,20 @@ export const SCENES = [
     w: ["အောင်ခန့်", "ကိုဝင်းနိုင်"],
     g: "ကျွန်တော် လန့်သွားတယ်။",
     p:
-      "Across the cab from behind the seats, both men in frame: Aung Khant turned half out of "
-      + "the driver's seat towards the passenger side, Ko Win Naing leaning forward with one arm "
-      + "out towards the dashboard cradle. Both are complete and separate in the frame and the "
-      + "windscreen is black beyond them.",
+      "Across the cab from behind the seats, both men in frame: Aung Khant at the wheel with his head "
+      + "turned towards the passenger side, Ko Win Naing settled in his own seat with one hand already "
+      + "resting flat on the dashboard beside the cradle. Both are complete and separate in the frame and "
+      + "the windscreen is black beyond them.",
     u: ["ကျွန်တော် လန့်သွားတယ်။", "“ဘာဖြစ်လို့လဲ အစ်ကို?”", "“ဖုန်းချလိုက်လို့ ပြောနေတယ်!”"] },
 
   { t: "The line went dead", c: [[1, "stinger"]], l: "ကားရှေ့ခန်း", k: "phone", tm: "dash",
     screen: true, w: ["ဖုန်း"],
     g: "ဖုန်းချလိုက်တော့ ကားထဲ တိတ်သွားတယ်။",
     p:
-      "Close on the phone back in its cradle, the screen still lit and showing the same short "
-      + "row of numerals, the dark dashboard around it. Nothing else in the frame carries light "
-      + "except the faint edge of the instrument panel. The windscreen beyond is black.",
+      "Close on the phone back in its cradle, its screen lit and square to the lens, the dark dashboard "
+      + "and the black plastic of the vent around it. The glow of the glass reaches a few inches onto the "
+      + "dashboard cloth and the faint edge of the instrument panel sits at the edge of frame. The "
+      + "windscreen beyond is black.",
     u: [
       "ကျွန်တော် ဖုန်းကို ချလိုက်တယ်။",
       "ကားထဲမှာ တိတ်ဆိတ်သွားတယ်။",
@@ -743,9 +833,9 @@ export const SCENES = [
     w: ["အောင်ခန့်"],
     g: "လူနောက်တာဖြစ်မှာပါတဲ့။ ဒါပေမဲ့ တစ်ခုခုမှားနေပြီ။",
     p:
-      "Aung Khant behind the wheel, both hands on it, his eyes on the road and his jaw set hard. "
-      + "The dash light catches the line of his cheek and the knuckles of both hands. The cab "
-      + "around him is dark, plain and empty.",
+      "Aung Khant behind the wheel, both hands on it, his eyes on the road and his jaw set hard. The "
+      + "dash light catches the line of his cheek and the knuckles of both hands. The passenger seat is "
+      + "behind the camera and out of frame, and the windscreen beyond him is black.",
     u: [
       "“အဲဒါ လူနောက်တာ ဖြစ်မှာပါ။”",
       "ကျွန်တော် ဘာမှမပြောဘူး။",
@@ -779,9 +869,10 @@ export const SCENES = [
     tm: "dash", call: true, w: ["အောင်ခန့်", "ဖုန်း"],
     g: "Speaker မဖွင့်ဘဲ နားနဲ့ကပ်ပြီး ကိုင်လိုက်တယ်။",
     p:
-      "Tight on the side of Aung Khant's head with the phone pressed flat to his ear, his hand "
-      + "cupped around it so the lit edge of the screen is only a thin line against his palm. His "
-      + "other hand is on the wheel at the bottom of the frame. His eyes are forward.",
+      "The side of Aung Khant's head with the phone pressed flat to his ear, the lit edge of the case "
+      + "only a thin line against his cheekbone. The back of his hand and his thumb lie flat along the "
+      + "case and his fingers are behind it, the wrist straight. His eyes are forward and the frame ends "
+      + "at his near shoulder.",
     u: [
       "ဒါနဲ့ Speaker မဖွင့်ဘဲ ဖုန်းကို နားနဲ့ကပ်ပြီး ကိုင်လိုက်တယ်။",
       "“ဟယ်လို…”",
@@ -841,9 +932,10 @@ export const SCENES = [
     w: ["အောင်ခန့်", "ဖုန်း"],
     g: "ကျွန်မအလောင်းကို ဘယ်သူနဲ့ သယ်နေတာလဲတဲ့။",
     p:
-      "Tight on the side of Aung Khant's head and the phone at his ear, his eyes cut sideways "
-      + "towards the passenger side without his head following them. The lit edge of the screen is "
-      + "against his cheek. The cab behind is dark and empty.",
+      "Tight on the side of Aung Khant's head and the phone at his ear, his eyes cut sideways towards "
+      + "the passenger side without his head following them. The lit edge of the case is against his "
+      + "cheek. Behind him the grey seat cloth and the black side window, and the frame ends at his "
+      + "shoulder.",
     u: [
       "“အစ်ကို… ကျွန်မအလောင်းကို ဘယ်သူနဲ့ သယ်နေတာလဲ?”",
       "ကျွန်တော် တိုးတိုးလေး ပြန်ဖြေတယ်။",
@@ -854,9 +946,9 @@ export const SCENES = [
     tm: "dash", call: true, w: ["အောင်ခန့်"],
     g: "ကျွန်မမှာ အစ်ကိုမရှိဘူးတဲ့။",
     p:
-      "Head and shoulders on Aung Khant, square to the lens, the phone at his ear and his face "
-      + "completely still, lit from below. His eyes are open wide and fixed. The background is the "
-      + "flat dark of the cab roof lining and nothing else.",
+      "Head and shoulders on Aung Khant, his head turned a few degrees off the lens with the phone flat "
+      + "against his far ear, his face completely still and his mouth closed. The instrument light is low "
+      + "along one side of his jaw. Behind him the dark roof lining and the top edge of the seat back.",
     u: [
       "ဖုန်းထဲမှာ ခဏတိတ်သွားတယ်။",
       "ပြီးတော့ မေသက်က တုန်တုန်ယင်ယင် ပြောတယ်။",
@@ -867,18 +959,20 @@ export const SCENES = [
     w: ["အောင်ခန့်", "ဖုန်း"],
     g: "ကျွန်မက တစ်ဦးတည်းသောသမီးပါတဲ့။",
     p:
-      "Very tight on the phone held flat against the ear, the hand around it and a band of cheek "
-      + "and jaw beside it. The screen glow outlines the fingers. Everything beyond the hand is "
-      + "soft black.",
+      "The side of Aung Khant's head with the phone flat against his ear and a band of cheek and jaw "
+      + "beside it. The back of his hand and his thumb lie along the dark case and the rest of his "
+      + "fingers are behind it. The screen light is a thin edge against his skin and everything beyond "
+      + "his shoulder is soft black.",
     u: ["ကျွန်တော် ရင်ထဲ ထိတ်သွားတယ်။", "“ဘာ?”", "“ကျွန်မက တစ်ဦးတည်းသောသမီးပါ…”"] },
 
   { t: "My hands went cold", l: "ကားရှေ့ခန်း", k: "hand", tm: "dash", call: true,
     w: ["အောင်ခန့်"],
     g: "လက်တွေ အေးစက်သွားတယ်။",
     p:
-      "Close on one hand on the lower rim of the steering wheel, the fingers locked tight enough "
-      + "to pale the knuckles, the forearm and the cuff of a pale blue sleeve in frame. The "
-      + "instrument light lies along the top of the hand. The dark footwell is below.",
+      "Close on one hand closed round the lower rim of the steering wheel, the fingers together over "
+      + "the rim and the thumb beneath it, the wrist straight and the cuff of a pale blue sleeve in "
+      + "frame. The instrument light lies along the back of the hand and the skin is the same ordinary "
+      + "brown as his face. The dark footwell is below.",
     u: [
       "ကျွန်တော် လက်တွေ အေးစက်သွားတယ်။",
       "အဲဒီအချိန်မှာ ဘေးက ကိုဝင်းနိုင်က မေးတယ်။",
@@ -889,10 +983,10 @@ export const SCENES = [
     w: ["အောင်ခန့်", "ကိုဝင်းနိုင်"],
     g: "သူငယ်ချင်းပါလို့ ပြောလိုက်တယ်။",
     p:
-      "Across the cab from behind the seats: Aung Khant at the wheel lowering the phone to his "
-      + "knee, Ko Win Naing in the passenger seat turned fully towards him and looking at him "
-      + "steadily. Both men are complete and separate in the frame. The windscreen beyond them is "
-      + "black.",
+      "Across the cab from behind the seats: Aung Khant at the wheel with the phone resting face down "
+      + "on his knee and one hand back on the rim, Ko Win Naing in the passenger seat turned towards him "
+      + "and looking at him steadily. Both men are complete and separate in the frame. The windscreen "
+      + "beyond them is black.",
     u: [
       "ကျွန်တော် ချက်ချင်း ဖုန်းချလိုက်တယ်။",
       "“သူငယ်ချင်းပါ အစ်ကို။”",
@@ -1017,9 +1111,10 @@ export const SCENES = [
     tm: "dash", call: true, w: ["အောင်ခန့်", "ဖုန်း"],
     g: "ကျွန်မလက်မှာ ကြိုးချည်ထားတယ်တဲ့။",
     p:
-      "Very tight on the phone flat against the ear and the hand holding it, a band of cheek "
-      + "beside it, everything else soft black. The screen light picks out the edge of two "
-      + "fingers. Nothing else is in the frame.",
+      "The side of Aung Khant's head and the phone flat against his ear, his jaw set and his eyes "
+      + "forward on the road. The back of his hand and his thumb lie against the dark back of the case "
+      + "and the rest of his fingers are behind it. The grey seat cloth and the black side window go soft "
+      + "behind his shoulder.",
     u: [
       "သူက တိုးတိုးလေး ပြောတယ်။",
       "“ကျွန်မလက်မှာ ကြိုးချည်ထားတယ်…”",
@@ -1052,10 +1147,10 @@ export const SCENES = [
     w: ["အောင်ခန့်", "ကိုဝင်းနိုင်"],
     g: "ဘေးကလူက ကျွန်တော့်လက်ကို လှမ်းဆွဲလိုက်တယ်။",
     p:
-      "Close on the gear lever between the two front seats: one hand resting on the knob and a "
-      + "second, heavier hand laid flat over the back of it, both steady and in plain view. Two "
-      + "shirt cuffs, one pale blue and one dark checked, come in from either side. The instrument "
-      + "light lies across both hands and the dark footwell is below.",
+      "Close on the gear lever between the two front seats: one hand resting still on the knob, and a "
+      + "second, heavier hand laid flat and open across the back of it, fingers together and pointing the "
+      + "same way, neither hand gripping the other. One pale blue cuff and one dark checked cuff come in "
+      + "from either side. The instrument light lies across both and the dark footwell is below.",
     u: [
       "အဲဒီအချိန်မှာ ဘေးက ကိုဝင်းနိုင်က ကျွန်တော့်လက်ကို လှမ်းဆွဲလိုက်တယ်။",
       "“ကားမရပ်နဲ့!”",
@@ -1079,9 +1174,10 @@ export const SCENES = [
     call: true, w: ["အောင်ခန့်", "ဖုန်း"],
     g: "နောက်ဆုံးစကား — ကျွန်မကို သူသတ်ခဲ့တာ။",
     p:
-      "Tight on the side of Aung Khant's head and the phone at his ear, his eyes cut hard "
-      + "sideways towards the passenger seat while his head stays forward. The screen glow is a "
-      + "thin line on his cheekbone. Everything beyond him in the cab is dark and empty.",
+      "Tight on the side of Aung Khant's head and the phone at his ear, his eyes cut hard sideways "
+      + "towards the passenger seat while his head stays forward. The light along the edge of the case is "
+      + "a thin line on his cheekbone. Behind his shoulder the grey seat cloth and the black side window "
+      + "go soft.",
     u: [
       "ကျွန်တော် သူ့ကို စိုက်ကြည့်နေမိတယ်။",
       "အဲဒီအချိန်မှာ ဖုန်းထဲက မေသက်က နောက်ဆုံးစကားတစ်ခွန်း ပြောလိုက်တယ်။",
@@ -1091,9 +1187,10 @@ export const SCENES = [
   { t: "I could not keep driving", l: "ကားရှေ့ခန်း", k: "wheel", tm: "dash", w: ["အောင်ခန့်"],
     g: "ဒီအတိုင်း ဆက်မောင်းလို့ မဖြစ်တော့ဘူး။",
     p:
-      "Aung Khant at the wheel from low across the dashboard, both hands on the rim, his eyes "
-      + "forward and moving — calculating rather than frightened. The instrument light is under "
-      + "his jaw and the black road is beyond the glass. The cab around him is dark and empty.",
+      "Aung Khant at the wheel from low across the dashboard, both hands on the rim, his eyes forward "
+      + "and narrowed — calculating rather than frightened. The instrument light is low along his jaw and "
+      + "the black road runs away beyond the glass. The passenger seat is behind the camera and out of "
+      + "frame.",
     u: [
       "ကျွန်တော် စိတ်ထဲမှာ ဆုံးဖြတ်ချက်တစ်ခု ချလိုက်တယ်။",
       "ဒီအတိုင်း ဆက်မောင်းလို့ မဖြစ်တော့ဘူး။",
@@ -1290,9 +1387,9 @@ export const SCENES = [
     w: ["ကိုဝင်းနိုင်"],
     g: "စကားများကြရင်း သူက မေသက်ကို ရိုက်မိခဲ့တယ်။",
     p:
-      "Close on his two hands on the aluminium table top, both open and flat and still, the "
-      + "fingers spread a little apart. A glass of tea stands beside them, untouched and full. The "
-      + "bulb light lies plainly across the table and the hands. Nothing else is in frame.",
+      "Close on one hand lying open and flat and still on the aluminium table top, the fingers together "
+      + "and the wrist straight. A glass of tea stands beside it, full and untouched. The bulb light lies "
+      + "plainly across the table top and the back of the hand, and the frame ends at the table edge.",
     u: [
       "နောက်ပိုင်းမှာ မေသက်က သူ့ကို လမ်းခွဲခဲ့တယ်။",
       "အဲဒီနေ့က သန်းဇော်က မေသက်ကို ပြန်တွေ့ဖို့ ခေါ်ခဲ့တယ်။",
@@ -1456,9 +1553,10 @@ export const SCENES = [
   { t: "Thank you", l: "ဆေးရုံအခန်း", k: "face", tm: "day", alive: true, w: ["မေသက်"],
     g: "အဆင်ပြေပါတယ် အစ်ကို။ ကျေးဇူးတင်ပါတယ်။",
     p:
-      "Head and shoulders on May Thet against the pillow, square to the lens, her face turned "
-      + "slightly up and a small tired smile on it. Daylight from the window is soft on one cheek. "
-      + "The pale green wall behind her is plain and empty.",
+      "Head and shoulders on May Thet against the pillow, her head turned a few degrees off the lens "
+      + "and tipped slightly up, a small tired smile on her face. Daylight from the window is soft on one "
+      + "cheek. The pale green wall and the white edge of the pillow are behind her and the frame ends at "
+      + "her shoulders.",
     u: [
       "“အဆင်ပြေပါတယ် အစ်ကို။ ကျေးဇူးတင်ပါတယ်နော်…”",
       "ကျွန်တော် ခဏတိတ်နေတယ်။",
@@ -1501,7 +1599,7 @@ export const SCENES = [
       + "separate in frame. The drip stand and the window are behind them.",
     u: ["ကျွန်တော် ရင်ထဲ ထိတ်သွားတယ်။", "“ဒါဆို မင်းဖုန်း ဘယ်မှာလဲ?”", "သူက ပြန်ဖြေတယ်။"] },
 
-  { t: "Lost three days ago", c: [[1, "stinger"]], l: "ဆေးရုံအခန်း", k: "phone", tm: "day",
+  { t: "Lost three days ago", c: [[1, "stinger"]], l: "ဆေးရုံအခန်း", k: "held", tm: "day",
     screen: true, w: ["ဖုန်း"],
     g: "သူ့ဖုန်းက သုံးရက်က ပျောက်သွားတာ။",
     p:
@@ -1518,10 +1616,10 @@ export const SCENES = [
     w: ["အောင်ခန့်", "မေသက်"],
     g: "မနေ့ညက နံပါတ်တွေ ဖုန်းထဲမှာ ရှိနေတယ်။",
     p:
-      "Close on two hands over the white sheet: a man's hand holding the phone out flat with its "
-      + "lit screen upward, and a woman's hand coming in from the other side with the fingertips "
-      + "just touching the edge of the case. Both wrists and cuffs are in frame and the sheet is "
-      + "the plain background. The daylight is flat across everything.",
+      "Close on the phone lying face up on the white sheet with its screen lit, a man's hand resting "
+      + "open and flat on the sheet beside it with the fingers together. A woman's hand lies still on the "
+      + "sheet on the far side of the phone, also open and flat. Both wrists and cuffs are in frame, the "
+      + "sheet is the plain background and the daylight is flat across everything.",
     u: [
       "မနေ့ညက ဖုန်းခေါ်ခဲ့တဲ့နံပါတ်တွေ ရှိနေတယ်။",
       "ကျွန်တော် မေသက်ကို ပြလိုက်တယ်။",
@@ -1620,16 +1718,16 @@ export const SCENES = [
     screen: true, w: ["ဖုန်း"],
     g: "အဲဒီအချိန်မှာ ဖုန်းမြည်လာတယ်။",
     p:
-      "Close on the phone lying face up on the white sheet, its screen lit in the flat daylight, "
-      + "the weave of the sheet around it. The scratched glass catches the window. Nothing else is "
-      + "in the frame.",
+      "Close on the phone lying face up on the white sheet, its screen lit in the flat daylight, the "
+      + "weave of the sheet around it. The scratched glass catches the window. The weave of the sheet "
+      + "runs out to every edge of frame.",
     u: [
       "ကျွန်တော်လည်း ခေါင်းညိတ်လိုက်တယ်။",
       "အဲဒီအချိန်မှာ ကျွန်တော့်ဖုန်း မြည်လာတယ်။",
       "မသိတဲ့နံပါတ်တစ်ခု။",
     ] },
 
-  { t: "The same number as last night", c: [[1, "bigstinger"]], l: "ဆေးရုံအခန်း", k: "phone",
+  { t: "The same number as last night", c: [[1, "bigstinger"]], l: "ဆေးရုံအခန်း", k: "held",
     tm: "day", screen: true, w: ["ဖုန်း"],
     g: "မေသက်အမေရဲ့နံပါတ်။",
     p:
@@ -1659,9 +1757,9 @@ export const SCENES = [
   { t: "Hello", l: "ဆေးရုံအခန်း", k: "ear", tm: "day", call: true, w: ["အောင်ခန့်", "ဖုန်း"],
     g: "ဖုန်းကိုင်လိုက်တယ် — အမျိုးသမီးတစ်ယောက်ရဲ့အသံ။",
     p:
-      "Tight on the side of Aung Khant's head with the phone against his ear, the pale green "
-      + "wall and the bright window edge behind him. His eyes are lowered and still. The daylight "
-      + "shows his face plainly and the room behind him is empty.",
+      "The side of Aung Khant's head with the phone against his ear, the pale green wall and the bright "
+      + "edge of the window behind him. His eyes are lowered and still and the daylight shows his face "
+      + "plainly. Behind his shoulder the wall runs plain and bare to the edge of frame.",
     u: ["ကျွန်တော် ဖုန်းကိုင်လိုက်တယ်။", "“ဟယ်လို…”", "အမျိုးသမီးတစ်ယောက်ရဲ့အသံ။"] },
 
   { t: "Son, thank you", c: [[1, "bigstinger"]], l: "ဆေးရုံအခန်း", k: "face", tm: "day",
@@ -1691,9 +1789,9 @@ export const SCENES = [
     w: ["အောင်ခန့်", "ဖုန်း"],
     g: "အန်တီ့သမီးလေးကို ကယ်ပေးခဲ့လို့…",
     p:
-      "Very tight on the phone flat against his ear and the hand holding it, a band of cheek and "
-      + "jaw beside it, the daylight clean on the back of his fingers. Everything beyond is soft "
-      + "and pale and empty.",
+      "The side of his head and the phone flat against his ear, his face calm and his eyes down. The "
+      + "daylight is clean on the back of his hand and on his thumb, and his fingers are behind the case. "
+      + "The pale wall of the room goes soft behind his shoulder.",
     u: ["ကျွန်တော် တိတ်နေမိတယ်။", "အသံက ဆက်ပြောတယ်။", "“အန်တီ့သမီးလေးကို ကယ်ပေးခဲ့လို့…”"] },
 
   { t: "Auntie", l: "ဆေးရုံအခန်း", k: "face", tm: "day", call: true, w: ["အောင်ခန့်"],
@@ -1708,9 +1806,9 @@ export const SCENES = [
     screen: true, w: ["အောင်ခန့်", "ဖုန်း"],
     g: "ဖုန်းပြတ်သွားတယ်။",
     p:
-      "Close on the hand lowering the phone away from the ear towards the chest, the screen "
-      + "turned part way towards the lens and still lit. The cuff of a pale blue sleeve and the "
-      + "edge of a shoulder are in frame. The pale wall behind is soft and empty.",
+      "Close on one hand lying open and still on the arm of a chair, palm up, the fingers together and "
+      + "relaxed. The phone lies face up across the palm with its screen dark. The daylight is plain on "
+      + "the hand and on the chair arm, and the pale wall behind goes soft.",
     u: [
       "“အန်တီ့သမီးလေးကို ဆက်ပြီး ဂရုစိုက်ပေးကြပါနော်…”",
       "အဲဒီနောက် ဖုန်းပြတ်သွားတယ်။",
@@ -1751,7 +1849,7 @@ export const SCENES = [
       "တချို့အမေတွေဟာ သူတို့သားသမီးတွေကို ကာကွယ်ဖို့ အသက်ရှင်နေဖို့တောင် မလိုအပ်ဘူးဆိုတာပါပဲ။",
     ] },
 
-  { t: "A week later, a message", c: [[1, "stinger"]], l: "ကားရှေ့ခန်း", k: "phone", tm: "day",
+  { t: "A week later, a message", c: [[1, "stinger"]], l: "ကားရှေ့ခန်း", k: "held", tm: "day",
     w: ["ဖုန်း"],
     g: "တစ်ပတ်လောက်ကြာတော့ Message တစ်စောင် ဝင်လာတယ်။",
     p:
@@ -1778,7 +1876,7 @@ export const SCENES = [
       "ဘာကိုဆိုလိုတာလဲ?",
     ] },
 
-  { t: "The number would not connect", l: "ကားရှေ့ခန်း", k: "phone", tm: "day", screen: true,
+  { t: "The number would not connect", l: "ကားရှေ့ခန်း", k: "held", tm: "day", screen: true,
     w: ["ဖုန်း"],
     g: "ပြန်ဆက်ကြည့်တော့ ဖုန်းမဝင်တော့ဘူး။",
     p:
@@ -1876,8 +1974,22 @@ SCENES.forEach((s) => {
   if (s.rear) cont += CONT_REAR;
   if (s.man) cont += CONT_MAN;
   if (s.alive) cont += CONT_ALIVE;
-  if (s.screen) cont += CONT_SCREEN;
+  /**
+   * ⚠️ THE SCREEN RULE RIDES ON WHETHER THE GLASS IS VISIBLE, NOT ON A FLAG.
+   *
+   * It was a per-shot `screen: true` and thirteen of the twenty-five shots
+   * holding the phone did not have it. Hanging it off the attached prop
+   * instead means it cannot be forgotten again: wherever the phone is in frame
+   * the glass is pinned, except on the `ear` key, where the glass is against a
+   * cheek and CONT_EAR pins the back of the case instead.
+   */
+  if (s.k === "ear") cont += CONT_EAR;
+  else if (s.screen || s.w?.includes("ဖုန်း")) cont += CONT_SCREEN;
+  if (s.k === "face") cont += CONT_FACE;
   if (s.white) cont += CONT_WHITE;
+  /** The wardrobe of whoever this shot actually names — see WEAR. */
+  const wear = (s.w ?? []).filter((n) => WEAR[n]).map((n) => WEAR[n]);
+  if (wear.length) cont += ` ⚠️ IDENTITY IN THIS FRAME: ${wear.join("; ")}.`;
   s.cont = cont;
   s.style = STYLE;
 });
