@@ -107,8 +107,15 @@ export const PROPS = [
     prompt:
       "A cheap black touchscreen smartphone, about six inches, in a scuffed black rubber case "
       + "with the corners worn grey. The glass is clean but marked with fine scratches that catch "
-      + "the light. ⚠️ THE SCREEN IS LIT AND HOLDS ONE SHORT ROW OF PLAIN PALE WESTERN NUMERALS "
-      + "CENTRED ON A DARK GREY BACKGROUND, AND THAT ROW IS THE WHOLE OF WHAT IS ON THE GLASS. ⚠️ IT IS AN ORDINARY WORKING PHONE, WHOLE AND UNDAMAGED." },
+      + "the light. ⚠️ THE PHONE IS UPRIGHT AND IT IS RINGING, AND THE GLASS IS LIT FROM "
+      + "INSIDE WITH A COOL WHITE-BLUE LIGHT THAT FALLS ON WHATEVER IS NEAREST IT. Near the top "
+      + "of the screen sits a plain grey circle the size of a thumbnail with nothing inside it. "
+      + "Under that circle, across the upper third of the glass, the eleven digits 09450038502 "
+      + "run in one unbroken row of pale type. Across the lower third sit two round buttons a "
+      + "finger's width apart, each about as wide as a fingertip — the left one green, the right "
+      + "one red, and each carrying a small white telephone-handset shape in the middle of it. "
+      + "⚠️ THOSE ELEVEN DIGITS AND THOSE TWO HANDSET SHAPES ARE THE WHOLE OF THE MARKING ON THE "
+      + "GLASS. ⚠️ IT IS AN ORDINARY WORKING PHONE, WHOLE AND UNDAMAGED." },
 
   { name: "အဖြူရောင်အထုပ်", en: "The white-wrapped parcel",
     prompt:
@@ -255,10 +262,27 @@ const CAM = {
    * The camera block and the shot were describing two different pictures.
    */
   held: "A PHONE HELD UP. Camera at chest height, a tight crop on a lit phone held up in one "
-    + "hand — the phone, the hand and the cuff fill the frame and the frame ends there. The "
-    + "phone is about as long as the hand from wrist to fingertip, held square and steady, the "
-    + "fingers wrapped round its far edge and hidden behind it so that only the back of the hand "
-    + "and the thumb are in view.",
+    + "hand — the phone, the hand and the cuff fill the frame and the frame ends there. ⚠️ THE "
+    + "PHONE STANDS UPRIGHT, ITS LONG EDGE RUNNING UP AND DOWN THE FRAME and its short edge "
+    + "across, held square and steady; it is about as long as the hand from wrist to fingertip. "
+    + "The fingers are wrapped round its far edge and hidden behind it so that only the back of "
+    + "the hand and the thumb are in view.",
+  /**
+   * ⚠️ A PHONE LYING DOWN IS NOT A PHONE IN THE CRADLE EITHER. Shot 102 was headed
+   * THE PHONE IN ITS CRADLE — "clipped to the dashboard vent" — over a line
+   * saying it lay on a hospital bedsheet in the morning. Same fault as `held`,
+   * one key further on.
+   */
+  flat: "A PHONE LYING ON A SURFACE. Camera at chest height looking down at a phone lying face "
+    + "up on a flat surface — the phone and the cloth or wood under it fill the frame and the "
+    + "frame ends there. It lies on its own with its long edge running up and down the frame, "
+    + "square to the camera, and the surface runs plain out to every edge around it.",
+  /** ⚠️ TWO HANDS, ONE EACH — CAM.hand is for one hand and says so. */
+  pair: "TWO HANDS ON A SURFACE. Camera at chest height looking down at a flat surface, one "
+    + "hand resting near each side of the frame and whatever lies between them in the middle "
+    + "— the two hands, the surface and that one thing fill the frame and the frame ends there. "
+    + "Each hand is open and flat with the fingers together, each belongs to a different "
+    + "person, and both wrists run out of frame at their own side.",
   desk: "ACROSS THE COUNTER. Camera at chest height on the public side of a police station "
     + "counter, square across it to whoever is standing behind it.",
 };
@@ -337,12 +361,100 @@ const CONT_ALIVE =
   + "THE SAME LIGHT AS THE ROOM AROUND HER.";
 
 /**
- * ⚠️ A NAME ON THE GLASS WOULD ANSWER THE FILM'S QUESTION.
+ * ⚠️ A SCREEN WRITTEN AS AN ABSENCE COMES BACK AS AN ABSENCE.
+ *
+ * The old rule ran: "ONE SHORT ROW OF PLAIN PALE WESTERN NUMERALS CENTRED ON A
+ * DARK GREY BACKGROUND AND ABSOLUTELY NOTHING ELSE — no name above it, no
+ * photograph, no words and no lettering of any kind." Four of its five clauses
+ * were things that are not there and the fifth put a number in the dead centre
+ * of an empty card. Flow drew precisely that, fourteen times: a flat grey
+ * rectangle with a few digits floating in the middle of it, lighting nothing,
+ * reading as a placeholder rather than as a telephone in the middle of a call.
+ * The fourteen shots Kaung flagged are exactly the fourteen this clause was
+ * attached to — no other shot on the board was flagged, and none of the twelve
+ * `ear` shots, which take CONT_EAR instead, was either.
+ *
+ * The rule still has to hold the thing it was written for — ⚠️ A NAME ON THE
+ * GLASS WOULD ANSWER THE FILM'S QUESTION — and it still must not ask for
+ * lettering, because the image renders Burmese as non-Burmese. It does not
+ * need to. An incoming call from a number nobody has saved is an ordinary
+ * screen made almost entirely of SHAPES: an empty round avatar, a row of
+ * digits, a green button and a red one with a white handset on each. None of
+ * that is spelling, none of it is a name, and all of it says "a call" at a
+ * glance. So the absence is stated once, positively, as what the whole of the
+ * marking IS — and the glass is given a job to do instead of a colour to be.
+ *
+ * ⚠️ AND IT IS THE SAME NUMBER EVERY TIME. Two shots are titled "the same
+ * number again" and "the same number as last night" and the board never said
+ * what the number was, so Flow invented one per frame and clipped it to four
+ * or five digits in thirteen of the fourteen. It is written out here once.
  */
-const CONT_SCREEN =
-  " ⚠️ THE PHONE SCREEN IN THIS FRAME CARRIES ONE SHORT ROW OF PLAIN PALE WESTERN NUMERALS "
-  + "CENTRED ON A DARK GREY BACKGROUND AND ABSOLUTELY NOTHING ELSE — no name above it, no "
-  + "photograph, no words and no lettering of any kind anywhere on the glass.";
+const NUM = "09450038502";
+
+/**
+ * Every lit state. The glass is a lamp, and a lamp has to land somewhere —
+ * "lit" on its own came back as a flat grey card that lit nothing at all.
+ * ⚠️ NOT "the brightest thing in frame": six of these shots are in morning
+ * daylight, where it plainly is not, and a screen told to beat the window
+ * blows out.
+ */
+const SCREEN_LIT =
+  " ⚠️ THE GLASS IS LIT FROM INSIDE WITH A COOL WHITE-BLUE LIGHT, even across the whole "
+  + "screen and clearly brighter than the surface it lies on or the hand that holds it, and that "
+  + "light lands on whatever is nearest it — the plastic around the phone, the cloth under it, "
+  + "the skin of the fingers — and falls away to nothing within a hand's width.";
+
+const SCREEN = {
+  /** Ringing, from a number with no name. The film's defining frame. */
+  ring:
+    " ⚠️ THE GLASS SHOWS AN INCOMING CALL FROM A NUMBER THAT HAS NO NAME ON IT. Near the "
+    + "top of the screen is a plain grey circle the size of a thumbnail with nothing inside it. "
+    + `Under that circle, across the upper third, the eleven digits ${NUM} run in one unbroken `
+    + "row of pale type. Across the lower third sit two round buttons a finger's width apart, "
+    + "each about as wide as a fingertip — the left one green, the right one red, each carrying "
+    + "a small white telephone-handset shape in the middle of it. Between the digits and the "
+    + "buttons the screen is plain dark grey. ⚠️ THOSE ELEVEN DIGITS AND THOSE TWO HANDSET "
+    + "SHAPES ARE THE WHOLE OF THE MARKING ON THE GLASS.",
+
+  /** Answered and still running — and the same picture as dialling out. */
+  call:
+    " ⚠️ THE GLASS SHOWS A CALL ALREADY RUNNING, TO A NUMBER THAT HAS NO NAME ON IT. "
+    + `Across the upper third of the screen the eleven digits ${NUM} run in one unbroken row of `
+    + "pale type. Below them, across the middle, sit six small round grey buttons in two rows of "
+    + "three, each with a plain pale mark in the centre of it. At the bottom of the glass, "
+    + "centred and alone, is one round red button about as wide as a fingertip with a small "
+    + "white telephone-handset shape in the middle of it. ⚠️ THOSE ELEVEN DIGITS AND THOSE "
+    + "PLAIN ROUND BUTTONS ARE THE WHOLE OF THE MARKING ON THE GLASS.",
+
+  /** The call list — the same number over and over, which is the point. */
+  log:
+    " ⚠️ THE GLASS SHOWS A LIST OF CALLS AND EVERY ONE OF THEM IS FROM THE SAME NUMBER, "
+    + "WHICH HAS NO NAME ON IT. Three rows run down the screen one under another, evenly spaced "
+    + "and identical: a small plain grey circle at the left edge of the row, then the eleven "
+    + `digits ${NUM} in pale type, then a thin open ring at the right edge. A hairline grey rule `
+    + "lies between one row and the next, and above and below the three rows the screen is plain "
+    + "dark grey. ⚠️ THOSE THREE IDENTICAL ROWS OF DIGITS AND THOSE PLAIN CIRCLES ARE THE "
+    + "WHOLE OF THE MARKING ON THE GLASS.",
+
+  /**
+   * One message. ⚠️ THE LINE INSIDE IT IS THE LAST THING THE FILM SAYS AND
+   * THE NARRATION SAYS IT — so the glass is turned off-square and what is in
+   * the bubble is left to read as texture, which is all Flow can spell anyway.
+   */
+  msg:
+    " ⚠️ THE GLASS SHOWS ONE MESSAGE AND ITS SENDER IS A NUMBER WITH NO NAME ON IT. The "
+    + `eleven digits ${NUM} sit alone in pale type across the top of the screen. Below them, `
+    + "against the left edge, is a single rounded grey rectangle about half the width of the "
+    + "glass and two lines deep, and under it the screen is plain dark grey out to the bottom "
+    + "edge. ⚠️ THE GLASS IS TURNED OBLIQUELY AWAY FROM THE LENS, so the pale marks inside "
+    + "that grey rectangle lie at a slant and read as texture rather than as type.",
+
+  /** Off. The one state with no light in it, so SCREEN_LIT is withheld. */
+  dark:
+    " ⚠️ THE GLASS IS OFF AND DARK. It is a flat black mirror and the whole of what is on "
+    + "it is the dim, soft, slanted reflection of whatever stands in front of it. It is lit "
+    + "entirely by the light already in the frame and is the darkest surface in the picture.",
+};
 
 /**
  * ⚠️ THE EAR SHOTS SHOW THE BACK OF THE PHONE, SO CONT_SCREEN IS WRONG FOR THEM.
@@ -479,7 +591,7 @@ export const SCENES = [
     ] },
 
   { t: "That is the name of the parcel", l: "ကားရှေ့ခန်း", k: "hand", tm: "dash", call: true,
-    screen: true, w: ["အောင်ခန့်", "ဖုန်း"],
+    scr: "call", w: ["အောင်ခန့်", "ဖုန်း"],
     g: "သယ်လာတဲ့အလောင်းရဲ့နာမည်ပဲ။",
     p:
       "Close on one hand lying open and still on the worn grey seat cloth beside his thigh, palm down, "
@@ -560,7 +672,7 @@ export const SCENES = [
       "အလောင်းသယ်တဲ့အလုပ်ကို အရင်က မလုပ်ဖူးဘူး။",
     ] },
 
-  { t: "Two lakh", l: "ကားရှေ့ခန်း", k: "hand", tm: "dash", screen: true,
+  { t: "Two lakh", l: "ကားရှေ့ခန်း", k: "hand", tm: "dash", scr: "call",
     w: ["အောင်ခန့်", "ဖုန်း"],
     g: "နှစ်သိန်းဆိုတော့ သဘောတူလိုက်တယ်။",
     p:
@@ -816,13 +928,13 @@ export const SCENES = [
     u: ["ကျွန်တော် လန့်သွားတယ်။", "“ဘာဖြစ်လို့လဲ အစ်ကို?”", "“ဖုန်းချလိုက်လို့ ပြောနေတယ်!”"] },
 
   { t: "The line went dead", c: [[1, "stinger"]], l: "ကားရှေ့ခန်း", k: "phone", tm: "dash",
-    screen: true, w: ["ဖုန်း"],
+    scr: "dark", w: ["ဖုန်း"],
     g: "ဖုန်းချလိုက်တော့ ကားထဲ တိတ်သွားတယ်။",
     p:
-      "Close on the phone back in its cradle, its screen lit and square to the lens, the dark dashboard "
-      + "and the black plastic of the vent around it. The glow of the glass reaches a few inches onto the "
-      + "dashboard cloth and the faint edge of the instrument panel sits at the edge of frame. The "
-      + "windscreen beyond is black.",
+      "Close on the phone back in its cradle with the glass gone out, square to the lens, the dark "
+      + "dashboard and the black plastic of the vent around it. The only light on it now is the thin "
+      + "green wash off the instrument panel at the edge of frame, lying along the top of the case. "
+      + "The windscreen beyond is black.",
     u: [
       "ကျွန်တော် ဖုန်းကို ချလိုက်တယ်။",
       "ကားထဲမှာ တိတ်ဆိတ်သွားတယ်။",
@@ -846,9 +958,9 @@ export const SCENES = [
     call: true, screen: true, w: ["ဖုန်း"],
     g: "ဆယ်မိနစ်ကြာတော့ အဲဒီနံပါတ်ပဲ ပြန်ဝင်လာတယ်။",
     p:
-      "Close on the phone in the dashboard cradle, the screen lit again with the same short row "
-      + "of numerals. The dark dashboard and the vent louvres around it. Beyond the glass the "
-      + "night and the rain on the windscreen.",
+      "Close on the phone in the dashboard cradle, ringing again with the same eleven digits on "
+      + "it. The dark dashboard and the vent louvres around it. Beyond the glass the night and the "
+      + "rain on the windscreen.",
     u: [
       "နောက်ထပ် ဆယ်မိနစ်လောက် မောင်းလာတော့ ဖုန်းထပ်မြည်လာတယ်။",
       "အဲဒီနံပါတ်ပဲ။",
@@ -1081,9 +1193,8 @@ export const SCENES = [
     screen: true, w: ["ဖုန်း"],
     g: "ဖုန်းထပ်မြည်လာတယ် — မေသက်။",
     p:
-      "Close on the lit phone in the dashboard cradle, the short row of numerals on the dark "
-      + "screen, a hand just entering frame from the right with the fingers open towards it. The "
-      + "dark dash and the black windscreen beyond.",
+      "Close on the phone ringing in the dashboard cradle, a hand just entering frame from the "
+      + "right with the fingers open towards it. The dark dash and the black windscreen beyond.",
     u: ["အဲဒီအချိန်မှာ ဖုန်းထပ်မြည်လာတယ်။", "မေသက်။", "ကျွန်တော် ချက်ချင်း ကိုင်လိုက်တယ်။"] },
 
   { t: "Stop the car", l: "ကားရှေ့ခန်း", k: "ear", tm: "dash", call: true,
@@ -1600,26 +1711,27 @@ export const SCENES = [
     u: ["ကျွန်တော် ရင်ထဲ ထိတ်သွားတယ်။", "“ဒါဆို မင်းဖုန်း ဘယ်မှာလဲ?”", "သူက ပြန်ဖြေတယ်။"] },
 
   { t: "Lost three days ago", c: [[1, "stinger"]], l: "ဆေးရုံအခန်း", k: "held", tm: "day",
-    screen: true, w: ["ဖုန်း"],
+    scr: "log", w: ["ဖုန်း"],
     g: "သူ့ဖုန်းက သုံးရက်က ပျောက်သွားတာ။",
     p:
-      "Close on the phone held flat in one hand in the daylight of the hospital room, the screen "
-      + "lit and square to the lens, the pale green wall soft behind it. The scratched glass picks "
-      + "up the window light along one edge. The hand and cuff below it are in frame.",
+      "Close on the phone held upright in one hand in the daylight of the hospital room, the call "
+      + "list open on it and square to the lens, the pale green wall soft behind it. The scratched "
+      + "glass picks up the window light along one edge. The hand and the pale blue cuff below it "
+      + "are in frame.",
     u: [
       "“ကျွန်မဖုန်းက လွန်ခဲ့တဲ့ သုံးရက်က ပျောက်သွားတာပါ…”",
       "ကျွန်တော် တိတ်သွားတယ်။",
       "ပြီးတော့ ကျွန်တော့်ဖုန်းထဲက Call History ကို ဖွင့်ကြည့်လိုက်တယ်။",
     ] },
 
-  { t: "Last night's numbers", l: "ဆေးရုံအခန်း", k: "hand", tm: "day", alive: true, screen: true,
-    w: ["အောင်ခန့်", "မေသက်"],
+  { t: "Last night's numbers", l: "ဆေးရုံအခန်း", k: "pair", tm: "day", alive: true, scr: "log",
+    w: ["အောင်ခန့်", "မေသက်", "ဖုန်း"],
     g: "မနေ့ညက နံပါတ်တွေ ဖုန်းထဲမှာ ရှိနေတယ်။",
     p:
-      "Close on the phone lying face up on the white sheet with its screen lit, a man's hand resting "
-      + "open and flat on the sheet beside it with the fingers together. A woman's hand lies still on the "
-      + "sheet on the far side of the phone, also open and flat. Both wrists and cuffs are in frame, the "
-      + "sheet is the plain background and the daylight is flat across everything.",
+      "Close on the phone lying face up in the middle of the white sheet with the call list open on "
+      + "it, a man's hand resting open and flat on the sheet to the left of it and a woman's hand "
+      + "resting open and flat to the right of it. Both wrists and cuffs are in frame, the sheet is "
+      + "the plain background and the daylight is flat across everything.",
     u: [
       "မနေ့ညက ဖုန်းခေါ်ခဲ့တဲ့နံပါတ်တွေ ရှိနေတယ်။",
       "ကျွန်တော် မေသက်ကို ပြလိုက်တယ်။",
@@ -1714,13 +1826,13 @@ export const SCENES = [
       "“အမေက ကျွန်မကို အမြဲကာကွယ်ပေးခဲ့တာ အစ်ကို…”",
     ] },
 
-  { t: "An unknown number", c: [[1, "stinger"]], l: "ဆေးရုံအခန်း", k: "phone", tm: "day",
+  { t: "An unknown number", c: [[1, "stinger"]], l: "ဆေးရုံအခန်း", k: "flat", tm: "day",
     screen: true, w: ["ဖုန်း"],
     g: "အဲဒီအချိန်မှာ ဖုန်းမြည်လာတယ်။",
     p:
-      "Close on the phone lying face up on the white sheet, its screen lit in the flat daylight, the "
-      + "weave of the sheet around it. The scratched glass catches the window. The weave of the sheet "
-      + "runs out to every edge of frame.",
+      "Close on the phone lying face up on the white sheet and ringing, its glass lit against the "
+      + "flat daylight, the weave of the sheet around it. The scratched glass catches the window "
+      + "along one edge. The weave of the sheet runs out to every edge of frame.",
     u: [
       "ကျွန်တော်လည်း ခေါင်းညိတ်လိုက်တယ်။",
       "အဲဒီအချိန်မှာ ကျွန်တော့်ဖုန်း မြည်လာတယ်။",
@@ -1731,9 +1843,9 @@ export const SCENES = [
     tm: "day", screen: true, w: ["ဖုန်း"],
     g: "မေသက်အမေရဲ့နံပါတ်။",
     p:
-      "Closer on the lit screen held up in one hand, square to the lens and filling most of the "
-      + "frame, the short row of pale numerals centred on the dark grey. The hand and the edge of "
-      + "a pale blue cuff are at the bottom of frame. The room beyond is soft.",
+      "Closer on the lit screen held upright in one hand, square to the lens and filling most of "
+      + "the frame, the eleven digits of the incoming call large and plain across it. The hand and "
+      + "the edge of a pale blue cuff are at the bottom of frame. The room beyond is soft.",
     u: [
       "ကျွန်တော် ဖုန်း Screen ကို ကြည့်လိုက်တယ်။",
       "မနေ့ညက ဖုန်းဆက်ခဲ့တဲ့နံပါတ်။",
@@ -1803,12 +1915,13 @@ export const SCENES = [
     u: ["ကျွန်တော် မျက်ရည်ဝဲလာတယ်။", "“အန်တီ…”", "သူက တိုးတိုးလေး ပြောတယ်။"] },
 
   { t: "The line went", c: [[1, "stinger"]], l: "ဆေးရုံအခန်း", k: "hand", tm: "day",
-    screen: true, w: ["အောင်ခန့်", "ဖုန်း"],
+    scr: "dark", w: ["အောင်ခန့်", "ဖုန်း"],
     g: "ဖုန်းပြတ်သွားတယ်။",
     p:
       "Close on one hand lying open and still on the arm of a chair, palm up, the fingers together and "
-      + "relaxed. The phone lies face up across the palm with its screen dark. The daylight is plain on "
-      + "the hand and on the chair arm, and the pale wall behind goes soft.",
+      + "relaxed. The phone lies face up along the palm with its long edge running from the base of "
+      + "his fingers down towards his wrist. The daylight is plain on the hand and on the chair arm, "
+      + "and the pale wall behind goes soft.",
     u: [
       "“အန်တီ့သမီးလေးကို ဆက်ပြီး ဂရုစိုက်ပေးကြပါနော်…”",
       "အဲဒီနောက် ဖုန်းပြတ်သွားတယ်။",
@@ -1850,13 +1963,13 @@ export const SCENES = [
     ] },
 
   { t: "A week later, a message", c: [[1, "stinger"]], l: "ကားရှေ့ခန်း", k: "held", tm: "day",
-    w: ["ဖုန်း"],
+    scr: "msg", w: ["ဖုန်း"],
     g: "တစ်ပတ်လောက်ကြာတော့ Message တစ်စောင် ဝင်လာတယ်။",
     p:
-      "Close on the phone held in one hand in daylight, the screen lit and tilted away from the "
-      + "lens so that the single short line of pale text on it is small, oblique and not readable "
-      + "at this angle. The dark grey of the screen and the scratched glass. The hand and cuff are "
-      + "in frame and the background is soft and plain.",
+      "Close on the phone held upright in one hand in daylight, lit and turned a quarter away from "
+      + "the lens so that the glass runs off at a slant. The scratched surface of it catches the "
+      + "window along the near edge. The hand and cuff are in frame and the background is soft and "
+      + "plain.",
     u: [
       "ဒါပေမဲ့ အဲဒီအဖြစ်အပျက်ပြီးနောက် တစ်ပတ်လောက်ကြာတော့ ကျွန်တော့်ဖုန်းထဲကို Message တစ်စောင် ဝင်လာတယ်။",
       "ပို့သူက မေသက်အမေရဲ့နံပါတ်။",
@@ -1876,13 +1989,13 @@ export const SCENES = [
       "ဘာကိုဆိုလိုတာလဲ?",
     ] },
 
-  { t: "The number would not connect", l: "ကားရှေ့ခန်း", k: "held", tm: "day", screen: true,
+  { t: "The number would not connect", l: "ကားရှေ့ခန်း", k: "held", tm: "day", scr: "call",
     w: ["ဖုန်း"],
     g: "ပြန်ဆက်ကြည့်တော့ ဖုန်းမဝင်တော့ဘူး။",
     p:
-      "Close on the lit phone held up in one hand, square to the lens, the short row of pale "
-      + "numerals on the dark grey screen. The daylight lies along the scratched glass. The hand "
-      + "and cuff are at the bottom of frame and the background is soft.",
+      "Close on the phone held upright in one hand, square to the lens, the number he has just "
+      + "dialled standing on the glass. The daylight lies along the scratched surface of it. The "
+      + "hand and cuff are at the bottom of frame and the background is soft.",
     u: [
       "ကျွန်တော် ချက်ချင်း ဖုန်းဆက်ကြည့်လိုက်တယ်။",
       "ဖုန်းမဝင်တော့ဘူး။",
@@ -1984,7 +2097,13 @@ SCENES.forEach((s) => {
    * cheek and CONT_EAR pins the back of the case instead.
    */
   if (s.k === "ear") cont += CONT_EAR;
-  else if (s.screen || s.w?.includes("ဖုန်း")) cont += CONT_SCREEN;
+  else if (s.scr || s.screen || s.w?.includes("ဖုန်း")) {
+    /** ⚠️ What the glass is DOING. Default: ringing. See SCREEN. */
+    const st = s.scr ?? "ring";
+    if (!SCREEN[st]) throw new Error(`shot "${s.t}" has no screen state scr="${st}"`);
+    cont += SCREEN[st];
+    if (st !== "dark") cont += SCREEN_LIT;
+  }
   if (s.k === "face") cont += CONT_FACE;
   if (s.white) cont += CONT_WHITE;
   /** The wardrobe of whoever this shot actually names — see WEAR. */
